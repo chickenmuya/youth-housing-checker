@@ -915,16 +915,16 @@
     }
 
     /* 거주 */
-    if (live === 'sep') push('부모님과 별도 거주', 'ok', '충족', '전입신고가 임차 주택에 되어 있어야 합니다.');
-    else if (live === 'same') push('부모님과 별도 거주', 'no', '미충족', '부모님과 같은 집에 살면 대상이 아닙니다.');
-    else push('부모님과 별도 거주', 'no', '미충족', '같은 주소에서 세대만 분리한 경우는 별도 거주로 보지 않습니다.');
+    if (live === 'sep') push('부모님과 별도 거주', 'ok', '별도 거주', '전입신고가 임차 주택에 되어 있어야 합니다.');
+    else if (live === 'same') push('부모님과 별도 거주', 'no', '동거', '부모님과 같은 집에 살면 대상이 아닙니다.');
+    else push('부모님과 별도 거주', 'no', '세대분리', '같은 주소에서 세대만 분리한 경우는 별도 거주로 보지 않습니다.');
 
     /* 무주택 */
-    if (house === 'none') push('무주택', 'ok', '충족', '분양권·입주권도 소유로 봅니다.');
-    else push('무주택', 'no', '미충족', '주택·분양권·입주권이 있으면 대상이 아닙니다.');
+    if (house === 'none') push('무주택', 'ok', '무주택', '분양권·입주권도 소유로 봅니다.');
+    else push('무주택', 'no', '주택 보유', '주택·분양권·입주권이 있으면 대상이 아닙니다.');
 
     /* 계약 형태 */
-    if (type === 'monthly') push('보증부 월세', 'ok', '충족', '반전세(보증금+월세)도 포함됩니다.');
+    if (type === 'monthly') push('보증부 월세', 'ok', '월세', '반전세(보증금+월세)도 포함됩니다.');
     else if (type === 'jeonse') push('보증부 월세', 'no', '전세', '청년월세지원은 전세 거주자를 지원하지 않습니다.');
     else if (type === 'public') push('보증부 월세', 'no', '공공임대', '공공임대주택 거주자는 제외됩니다.');
     else push('보증부 월세', 'no', '전대차', '한 실(방)을 여러 명이 나눠 쓰는 전대차는 제외됩니다.');
@@ -938,7 +938,7 @@
     if (rent <= WOLSE_MAX_RENT) {
       push('월세', 'ok', wonShort(rent), '기준 60만 원 이하');
     } else if (rent + conv <= WOLSE_MAX_SUM) {
-      push('월세', 'mid', wonShort(rent), '월세가 60만 원을 넘지만 보증금 환산액(' + comma(conv) + '원)과 합쳐 ' + comma(rent + conv) + '원으로 70만 원 이하입니다.');
+      push('월세', 'ok', wonShort(rent), '월세가 60만 원을 넘지만 보증금 환산액(' + comma(conv) + '원)과 합쳐 ' + comma(rent + conv) + '원으로 70만 원 이하라 신청할 수 있습니다.');
     } else {
       push('월세', 'no', wonShort(rent), '보증금 환산액 ' + comma(conv) + '원을 더하면 ' + comma(rent + conv) + '원으로 70만 원을 넘습니다.');
     }
@@ -1005,7 +1005,7 @@
       $('wMonths').textContent = WOLSE_MONTHS + '개월';
       $('wTotal').textContent = wonShort(amount * WOLSE_MONTHS);
     }
-    $('wIncomeLimit').textContent = wonShort(yLimit).replace(' 원', '');
+    $('wIncomeLimit').textContent = wonShort(yLimit);
 
     /* 항목 표시 */
     var rhtml = '';
@@ -1155,11 +1155,11 @@
     }
 
     /* 공통 */
-    if (head) push('세대주', 'ok', '충족', '1개월 내 세대분가·합가 예정자도 인정됩니다.');
-    else push('세대주', 'no', '미충족', '세대원은 신청할 수 없습니다. 세대주이거나 3개월 내 결혼으로 세대주가 될 예정이어야 합니다.');
+    if (head) push('세대주', 'ok', '세대주', '1개월 내 세대분가·합가 예정자도 인정됩니다.');
+    else push('세대주', 'no', '세대원', '세대원은 신청할 수 없습니다. 세대주이거나 3개월 내 결혼으로 세대주가 될 예정이어야 합니다.');
 
-    if (house) push('무주택(세대원 전원)', 'ok', '충족', '형제·자매는 세대원에 포함하지 않습니다.');
-    else push('무주택(세대원 전원)', 'no', '미충족', '세대원 중 한 명이라도 주택이 있으면 대상이 아닙니다.');
+    if (house) push('무주택(세대원 전원)', 'ok', '전원 무주택', '형제·자매는 세대원에 포함하지 않습니다.');
+    else push('무주택(세대원 전원)', 'no', '보유자 있음', '세대원 중 한 명이라도 주택이 있으면 대상이 아닙니다.');
 
     if (noLoan) push('기존 대출', 'ok', '없음', '기금·은행 전세자금대출과 주택담보대출이 있으면 중복 대출이 안 됩니다.');
     else push('기존 대출', 'no', '있음', '기존 전세자금대출·주택담보대출이 있으면 신규 대출이 어렵습니다.');
@@ -1241,7 +1241,7 @@
       var mi2 = Math.round(best.limit * best.rate / 100 / 12);
       $('jMonth').textContent = comma(mi2) + '원';
       var selfAmt = dep - best.limit;
-      $('jSelf').textContent = selfAmt > 0 ? wonShort(selfAmt).replace(' 원', '') : '0원';
+      $('jSelf').textContent = selfAmt > 0 ? wonShort(selfAmt) : '0원';
     } else {
       v.className = 'vb no';
       v.textContent = '대상 아님';
@@ -1250,7 +1250,7 @@
       $('jLimitSub').textContent = '아래 사유를 확인하세요.';
       $('jRate').textContent = '—';
       $('jMonth').textContent = '—';
-      $('jSelf').textContent = dep > 0 ? wonShort(dep).replace(' 원', '') : '—';
+      $('jSelf').textContent = dep > 0 ? wonShort(dep) : '—';
     }
 
     /* 항목 */
