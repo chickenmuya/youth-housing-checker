@@ -1,0 +1,1350 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<!-- Google tag (gtag.js) · 방문자 통계 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6SFDD7QLC7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-6SFDD7QLC7');
+</script>
+<script>
+/* 가벼운 클릭 이벤트 추적: gtag가 없으면 조용히 넘어간다. */
+(function(){
+  function track(name, params){
+    try { if (typeof gtag === 'function') gtag('event', name, params || {}); } catch (e) {}
+  }
+  window.cmTrack = track;
+  document.addEventListener('click', function(ev){
+    var t = ev.target;
+    var a = t && t.closest ? t.closest('a[href]') : null;
+    if (a) {
+      var href = a.getAttribute('href') || '';
+      var label = (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 60);
+      if (href.indexOf('ctee.kr') !== -1) { track('store_click', {store: 'ctee', link_url: href, link_text: label}); return; }
+      if (href.indexOf('kmong.com') !== -1) { track('store_click', {store: 'kmong', link_url: href, link_text: label}); return; }
+      var cmTools = ['shift-pay-calculator','shift-calendar-generator','rent-tax-refund-calculator','jeonse-wolse-calculator','qr-card-generator','salary-severance-calculator','youth-housing-checker'];
+      for (var ti = 0; ti < cmTools.length; ti++) { if (href.indexOf(cmTools[ti]) !== -1) { track('tool_switch', {to_tool: cmTools[ti]}); return; } }
+    }
+    var b = t && t.closest ? t.closest('button') : null;
+    if (b) {
+      if (b.hasAttribute('data-tab')) { track('tab_switch', {tab: b.getAttribute('data-tab')}); return; }
+      if (b.hasAttribute('data-preset')) { track('preset_click', {preset: b.getAttribute('data-preset')}); return; }
+    }
+  }, true);
+})();
+</script>
+<title>청년월세지원·버팀목 전세대출 자가진단 | 2026 기준 10초 확인 (무료)</title>
+<meta name="description" content="출생연도·소득·보증금·월세만 넣으면 청년월세지원(월 최대 20만원·24개월)과 버팀목 전세대출(청년전용·신혼·일반) 대상 여부와 예상 한도·금리를 바로 판정합니다. 2026년 기준중위소득 60%·100% 금액표와 순자산 3.45억 기준 반영. 회원가입·설치 없이 무료." />
+<meta name="author" content="치킨무야" />
+<meta name="theme-color" content="#3182f6" />
+<link rel="canonical" href="https://chickenmuya.github.io/youth-housing-checker/" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://chickenmuya.github.io/youth-housing-checker/" />
+<meta property="og:image" content="https://chickenmuya.github.io/youth-housing-checker/og-image.png" />
+<meta property="og:image:alt" content="청년월세지원·버팀목 전세대출 자가진단기 화면" />
+<meta property="og:site_name" content="치킨무야 무료 웹툴" />
+<meta property="og:locale" content="ko_KR" />
+<meta property="og:title" content="청년월세지원·버팀목 전세대출 자가진단기 (2026 기준)" />
+<meta property="og:description" content="청년월세지원 적격 여부와 버팀목 전세대출 예상 한도·금리를 한 화면에서. 2026년 소득·재산·보증금 기준 반영. 무료." />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://chickenmuya.github.io/youth-housing-checker/og-image.png" />
+<meta name="twitter:title" content="청년월세지원·버팀목 전세대출 자가진단기" />
+<meta name="twitter:description" content="청년월세지원(월 20만원·24개월)과 버팀목 전세대출 한도·금리를 2026년 기준으로 자가진단." />
+<meta name="naver-site-verification" content="75287276ebf66b00e48cf706e7d29b61a7287a81" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"청년월세지원·버팀목 전세대출 자가진단기","url":"https://chickenmuya.github.io/youth-housing-checker/","applicationCategory":"FinanceApplication","operatingSystem":"Web","inLanguage":"ko","description":"2026년 기준중위소득 60%·100% 금액표와 재산·보증금 기준으로 청년월세지원 대상 여부와 예상 지원액을 판정하고, 청년전용·신혼부부전용·일반 버팀목 전세자금대출의 예상 한도와 금리를 계산하는 무료 도구.","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"publisher":{"@type":"Organization","name":"치킨무야 무료 웹툴","url":"https://chickenmuya.github.io/"},"isPartOf":{"@type":"WebSite","name":"치킨무야 무료 웹툴","url":"https://chickenmuya.github.io/"}}
+</script>
+<style>
+  :root{
+    --bg:#f2f4f6; --card:#fff; --ink:#191f28; --ink2:#333d4b; --sub:#6b7684; --sub2:#8b95a1;
+    --line:#e5e8eb; --line2:#f2f4f6; --blue:#3182f6; --blue2:#1b64da; --weak:#e8f3ff;
+    --green:#0f9960; --greenbg:#e7f7ef; --red:#e5484d; --redbg:#fdecec; --amber:#8a5a00; --amberbg:#fff4d6;
+    --r:20px; --shadow:0 1px 2px rgba(0,0,0,.04), 0 8px 24px rgba(25,31,40,.06);
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-size:15px;line-height:1.5;
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Pretendard","Malgun Gothic","Noto Sans KR",sans-serif;
+    -webkit-font-smoothing:antialiased;word-break:keep-all}
+  a{color:inherit}
+
+  .cmtop{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .cmtop-in{max-width:1120px;margin:0 auto;padding:10px 18px;display:flex;align-items:center;gap:12px;justify-content:space-between}
+  .cmtop-brand{display:flex;align-items:center;gap:7px;font-weight:800;font-size:14px;letter-spacing:-.02em;white-space:nowrap;color:var(--ink);text-decoration:none}
+  .cmtop-brand i{width:9px;height:9px;border-radius:50%;background:var(--blue);display:inline-block}
+  .cmtop-brand span{font-weight:600;color:var(--sub2);font-size:12.5px}
+  .cmtop-nav{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none}
+  .cmtop-nav::-webkit-scrollbar{display:none}
+  .cmtop-nav a{white-space:nowrap;font-size:12.5px;color:var(--sub);text-decoration:none;padding:6px 10px;border-radius:999px;background:var(--line2)}
+  .cmtop-nav a:hover{background:var(--weak);color:var(--blue2)}
+
+  .hero{background:radial-gradient(130% 130% at 12% 0%, #dbeaff 0%, #eaf2fb 46%, #f2f4f6 100%);padding:40px 18px 34px}
+  .hero-inner{max-width:1120px;margin:0 auto}
+  .badge{display:inline-flex;align-items:center;gap:6px;background:#fff;color:var(--blue2);font-size:12px;font-weight:800;padding:6px 11px;border-radius:999px;border:1px solid #d7e7fb}
+  .badge i{width:7px;height:7px;border-radius:50%;background:var(--blue);display:inline-block}
+  h1{font-size:28px;line-height:1.3;letter-spacing:-.045em;font-weight:900;margin:14px 0 10px;max-width:760px}
+  h1 em{font-style:normal;color:var(--blue2)}
+  .lede{font-size:14.5px;color:var(--ink2);line-height:1.65;margin:0;max-width:680px}
+  .hero-stats{display:flex;flex-wrap:wrap;gap:6px;margin-top:15px}
+  .hero-stats span{font-size:11.5px;font-weight:700;color:var(--blue2);background:#fff;border:1px solid #d7e7fb;border-radius:999px;padding:6px 10px}
+
+  .wrap{max-width:1120px;margin:0 auto;padding:0 18px 60px}
+
+  .tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:6px;margin:-18px 0 16px;box-shadow:var(--shadow);position:relative;z-index:5}
+  .tabs button{border:0;background:transparent;border-radius:11px;padding:12px 6px;font-size:12.5px;font-weight:800;letter-spacing:-.02em;color:var(--sub);cursor:pointer;font-family:inherit;display:flex;align-items:center;justify-content:center;gap:5px;min-width:0;line-height:1.25;text-align:center}
+  .tabs button .num{display:inline-flex;align-items:center;justify-content:center;width:18px;height:18px;border-radius:50%;background:var(--line2);color:var(--sub2);font-size:10.5px;flex:none}
+  .tabs button[aria-selected="true"]{background:var(--blue);color:#fff;box-shadow:0 4px 12px rgba(49,130,246,.24)}
+  .tabs button[aria-selected="true"] .num{background:rgba(255,255,255,.22);color:#fff}
+
+  .grid{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;align-items:start}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px 16px;box-shadow:var(--shadow);min-width:0}
+  .card h2{font-size:15px;font-weight:900;letter-spacing:-.03em;margin:0 0 3px}
+  .card h2 span{font-size:11.5px;font-weight:700;color:var(--sub2);margin-left:6px}
+  .card .hdesc{margin:0 0 14px;font-size:11.5px;color:var(--sub2);line-height:1.6}
+
+  .field{margin-bottom:13px}
+  .field > label,.field > .flabel{display:block;font-size:12px;font-weight:800;color:var(--ink2);margin-bottom:6px;letter-spacing:-.01em}
+  .field .hint{font-size:10.5px;color:var(--sub2);margin-top:5px;line-height:1.55}
+  .inp{display:flex;align-items:center;border:1px solid var(--line);border-radius:12px;background:#fafbfc;padding:0 12px;transition:.15s}
+  .inp:focus-within{border-color:var(--blue);background:#fff;box-shadow:0 0 0 3px rgba(49,130,246,.1)}
+  .inp input{flex:1;min-width:0;border:0;background:transparent;font:inherit;font-size:16px;font-weight:800;letter-spacing:-.02em;color:var(--ink);padding:11px 8px 11px 0;outline:none;text-align:right;font-variant-numeric:tabular-nums}
+  .inp .unit{font-size:12px;font-weight:700;color:var(--sub2);flex:none;padding-right:2px}
+  select.inp{width:100%;font:inherit;font-size:14px;font-weight:800;padding:11px 12px;color:var(--ink);appearance:none;
+    background-image:url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%238b95a1' stroke-width='1.6' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+    background-repeat:no-repeat;background-position:right 13px center}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+
+  .res{background:linear-gradient(180deg,#f7fbff 0%,#fff 60%);border:1px solid #dbe9fb}
+  .verdict{display:flex;align-items:center;gap:10px;margin:0 0 12px}
+  .verdict .vb{flex:none;font-size:12px;font-weight:900;padding:7px 12px;border-radius:999px;letter-spacing:-.02em}
+  .verdict .vb.ok{background:var(--greenbg);color:var(--green)}
+  .verdict .vb.mid{background:var(--amberbg);color:var(--amber)}
+  .verdict .vb.no{background:var(--redbg);color:var(--red)}
+  .verdict .vt{min-width:0;font-size:11.5px;color:var(--sub);line-height:1.5}
+  .big{margin:2px 0 0}
+  .big .lb{font-size:11.5px;font-weight:800;color:var(--blue2);letter-spacing:-.01em}
+  .big .val{font-size:31px;font-weight:900;letter-spacing:-.05em;line-height:1.15;margin-top:2px;font-variant-numeric:tabular-nums}
+  .big .val small{font-size:16px;font-weight:800;color:var(--sub);margin-left:2px;letter-spacing:0}
+  .big .sub{font-size:11.5px;color:var(--sub);margin-top:5px;line-height:1.6}
+
+  .tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;margin:14px 0 4px}
+  .tile{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 9px;min-width:0}
+  .tile span{display:block;font-size:10.5px;font-weight:700;color:var(--sub2);letter-spacing:-.01em}
+  .tile b{display:block;margin-top:3px;font-size:13px;font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+
+  .rows{margin:12px 0 0;border-top:1px solid var(--line2)}
+  .row{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid var(--line2)}
+  .row .rmain{min-width:0;flex:1}
+  .row .nm{display:block;font-size:12.5px;font-weight:800;letter-spacing:-.01em}
+  .row .fx{display:block;font-size:10.5px;color:var(--sub2);margin-top:2px;line-height:1.55}
+  .row .am{font-size:12px;font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--ink2);flex:none}
+  .pill{display:inline-block;margin-left:5px;font-size:9.5px;font-weight:800;padding:2px 6px;border-radius:999px;vertical-align:1px;flex:none}
+  .pill.ok{background:var(--greenbg);color:var(--green)}
+  .pill.mid{background:var(--amberbg);color:var(--amber)}
+  .pill.no{background:var(--redbg);color:var(--red)}
+  .pill.skip{background:var(--line2);color:var(--sub2)}
+
+  .warnbox{margin-top:12px;padding:11px 12px;border-radius:12px;font-size:11.5px;line-height:1.65;font-weight:700}
+  .warnbox.bad{background:var(--redbg);color:var(--red)}
+  .warnbox.info{background:var(--weak);color:var(--blue2)}
+  .warnbox.amber{background:var(--amberbg);color:var(--amber)}
+  .warnbox.good{background:var(--greenbg);color:var(--green)}
+  .warnbox[hidden]{display:none}
+
+  .alts{margin-top:14px}
+  .alts h3{font-size:12.5px;font-weight:900;letter-spacing:-.02em;margin:0 0 8px}
+  .alt{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:#fff;text-decoration:none;margin-bottom:7px}
+  .alt:hover{border-color:#bcd7fd;background:#f7fbff}
+  .alt .ai{flex:none;width:28px;height:28px;border-radius:9px;background:var(--weak);display:flex;align-items:center;justify-content:center;font-size:14px}
+  .alt b{display:block;font-size:12px;font-weight:800;letter-spacing:-.01em}
+  .alt small{display:block;font-size:10.5px;color:var(--sub2);line-height:1.5;margin-top:1px}
+  .alt .ar{margin-left:auto;flex:none;font-size:11px;font-weight:800;color:var(--blue2)}
+
+  .cmp{margin-top:14px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 14px;box-shadow:var(--shadow)}
+  .cmp h3{font-size:13.5px;font-weight:900;letter-spacing:-.02em;margin:0 0 3px}
+  .cmp p.desc{margin:0 0 11px;font-size:11px;color:var(--sub2);line-height:1.6}
+  .tbl{width:100%;border-collapse:collapse;font-size:11.5px}
+  .tbl th,.tbl td{padding:8px 6px;text-align:right;font-variant-numeric:tabular-nums;border-bottom:1px solid var(--line2);white-space:nowrap}
+  .tbl th{font-weight:800;color:var(--sub2);font-size:10.5px;background:#fafbfc}
+  .tbl td:first-child,.tbl th:first-child{text-align:left;white-space:normal}
+  .tbl tbody tr.hl td{background:var(--weak);font-weight:800;color:var(--blue2)}
+  .scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 -2px}
+
+  .info{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px 18px;margin:14px 0;box-shadow:var(--shadow)}
+  .info h2{font-size:15px;font-weight:900;letter-spacing:-.025em;margin:0 0 4px}
+  .info h2 span{font-size:11.5px;font-weight:700;color:var(--sub2);margin-left:6px}
+  .info .hdesc{margin:0 0 14px;font-size:11.5px;color:var(--sub2);line-height:1.6}
+  .info h3{font-size:12.5px;font-weight:900;margin:16px 0 7px;letter-spacing:-.02em}
+  .info h3:first-of-type{margin-top:2px}
+  .chk{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr;gap:6px}
+  .chk li{position:relative;padding:9px 11px 9px 30px;border:1px solid var(--line);border-radius:11px;background:#fafbfc;font-size:11.5px;line-height:1.6;color:var(--ink2)}
+  .chk li::before{content:"";position:absolute;left:11px;top:13px;width:11px;height:11px;border:1.6px solid #c3cedb;border-radius:3px}
+  .chk li b{color:var(--ink)}
+
+  details.faq{border:1px solid var(--line);border-radius:12px;background:#fafbfc;margin-bottom:7px;overflow:hidden}
+  details.faq summary{cursor:pointer;padding:12px 34px 12px 13px;font-size:12.5px;font-weight:800;letter-spacing:-.01em;list-style:none;position:relative}
+  details.faq summary::-webkit-details-marker{display:none}
+  details.faq summary::after{content:"+";position:absolute;right:14px;top:11px;font-size:16px;font-weight:700;color:var(--sub2)}
+  details.faq[open] summary::after{content:"−"}
+  details.faq .ans{padding:0 13px 13px;font-size:11.5px;color:var(--sub);line-height:1.75}
+  details.faq .ans b{color:var(--ink2)}
+  details.faq .ans a{color:var(--blue2);font-weight:700;text-decoration:none;border-bottom:1px solid rgba(27,100,218,.3)}
+
+  .cta{background:#20242b;color:#fff;border-radius:var(--r);padding:22px 18px;margin:16px 0 14px}
+  .cta .eyebrow{display:inline-block;font-size:10.5px;font-weight:800;color:#9dc0f6;background:rgba(49,130,246,.16);border:1px solid rgba(120,170,240,.28);padding:5px 9px;border-radius:999px}
+  .cta h3{font-size:16px;line-height:1.45;font-weight:800;margin:11px 0 14px;letter-spacing:-.03em}
+  .cta h3 em{font-style:normal;color:#8fbcff}
+  .cta .btn{display:block;text-align:center;text-decoration:none;font-weight:800;font-size:13px;border-radius:12px;padding:12px 14px;margin-top:8px}
+  .cta .btn.primary{background:var(--blue);color:#fff}
+  .cta .btn.ghost{background:rgba(255,255,255,.09);color:#fff;border:1px solid rgba(255,255,255,.2)}
+  .cta .link{display:inline-block;margin-top:12px;color:#a9c4f0;font-size:12px;font-weight:700;text-decoration:none;border-bottom:1px solid rgba(169,196,240,.35);padding-bottom:1px}
+  .cta-foot{margin:12px 0 0;font-size:10.5px;color:#8d97a8;line-height:1.6}
+
+  .basis{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:20px 18px;margin-bottom:14px;box-shadow:var(--shadow)}
+  .basis h2{font-size:14.5px;font-weight:900;letter-spacing:-.02em;margin:0 0 10px}
+  .basis ul{margin:0;padding-left:17px;font-size:11.5px;color:var(--sub);line-height:1.85}
+  .basis b{color:var(--ink2)}
+  .basis p{font-size:11.5px;color:var(--sub);line-height:1.75;margin:10px 0 0}
+
+  .cmtools{margin:26px 0 8px;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:20px 18px 16px}
+  .cmtools h2{font-size:15px;font-weight:800;letter-spacing:-.02em;margin:0 0 4px;color:var(--ink)}
+  .cmtools h2 span{font-weight:600;font-size:11.5px;color:var(--sub2);margin-left:6px}
+  .cmtools-desc{margin:0 0 13px;font-size:11.5px;color:var(--sub2);line-height:1.6}
+  .cmtools ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:8px}
+  .cmtools li{min-width:0;display:flex}
+  .cmtools a,.cmtools .cur{display:block;width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:12px;background:#fafbfc;text-decoration:none;color:var(--ink)}
+  .cmtools a:hover{border-color:#bcd7fd;background:#f5f9ff}
+  .cmtools b{display:block;font-size:12.5px;font-weight:800;letter-spacing:-.01em;margin-bottom:3px;word-break:keep-all}
+  .cmtools small{display:block;font-size:11px;color:var(--sub2);line-height:1.5;word-break:keep-all}
+  .cmtools .cur{background:var(--weak);border-color:#c6defc}
+  .cmtools .cur b{color:var(--blue2)}
+  .cmtools em{display:inline-block;margin-top:7px;font-style:normal;font-size:10px;font-weight:800;color:var(--blue2);background:#fff;border:1px solid #c6defc;padding:2px 7px;border-radius:999px}
+
+  .sign{display:flex;justify-content:space-between;gap:10px;font-size:10.5px;color:var(--sub2);padding:12px 2px 0}
+  footer{text-align:center;font-size:11.5px;color:var(--sub2);padding:26px 18px 40px}
+  footer a{text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:1px}
+
+  @media (max-width:420px){
+    h1{font-size:24px}
+    .big .val{font-size:27px}
+    .tabs button{font-size:11px;padding:11px 3px;gap:3px}
+    .tabs button .num{display:none}
+    .tile b{font-size:11.5px}
+    .two{grid-template-columns:1fr}
+  }
+  @media (min-width:880px){
+    h1{font-size:35px}
+    .hero{padding:52px 18px 40px}
+    .tabs{margin-top:-20px}
+    .tabs button{font-size:14px;padding:14px 8px}
+    .grid{grid-template-columns:minmax(0,390px) minmax(0,1fr);gap:16px}
+    .card{padding:22px 20px}
+    .big .val{font-size:38px}
+    .chk{grid-template-columns:1fr 1fr}
+    .cta{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:0 28px;align-items:center;padding:26px 28px}
+    .cta .eyebrow{grid-column:1;justify-self:start}
+    .cta h3{grid-column:1;margin:10px 0 4px;font-size:18.5px}
+    .cta-actions{grid-column:2;grid-row:1 / span 2}
+    .cta .link,.cta-foot{grid-column:1 / -1;margin-top:8px;justify-self:start}
+  }
+</style>
+</head>
+<body>
+
+<header class="cmtop">
+  <div class="cmtop-in">
+    <a class="cmtop-brand" href="https://chickenmuya.github.io/"><i></i>치킨무야 <span>무료 웹툴</span></a>
+    <nav class="cmtop-nav" aria-label="다른 무료 도구">
+      <a href="https://chickenmuya.github.io/shift-pay-calculator/">1호 수당 계산</a>
+      <a href="https://chickenmuya.github.io/shift-calendar-generator/">2호 교대근무표</a>
+      <a href="https://chickenmuya.github.io/rent-tax-refund-calculator/">3호 연말정산</a>
+      <a href="https://chickenmuya.github.io/jeonse-wolse-calculator/">4호 전월세</a>
+      <a href="https://chickenmuya.github.io/qr-card-generator/">5호 QR 카드</a>
+      <a href="https://chickenmuya.github.io/salary-severance-calculator/">6호 실수령액</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <span class="badge"><i></i>치킨무야 무료 웹툴 · 7호</span>
+    <h1>청년월세지원·버팀목 전세대출<br /><em>내가 받을 수 있는지</em> 10초 진단</h1>
+    <p class="lede">출생연도와 소득, 보증금·월세만 넣으면 청년월세지원 대상 여부와 예상 지원액, 버팀목 전세자금대출의 예상 한도·금리까지 한 번에 나옵니다. 2026년 기준중위소득 금액표와 순자산 3.45억 원 기준을 그대로 반영했습니다. 회원가입·설치 없이, 입력한 값은 서버로 보내지 않습니다.</p>
+    <div class="hero-stats">
+      <span>2026년 기준중위소득 60%·100% 반영</span>
+      <span>청년월세 월 20만 원 × 24개월</span>
+      <span>버팀목 3종 한도·금리 비교</span>
+    </div>
+  </div>
+</section>
+
+<main class="wrap">
+
+  <nav class="tabs" role="tablist" aria-label="진단 종류">
+    <button type="button" role="tab" id="tab-wolse" data-tab="wolse" aria-selected="true" aria-controls="panel-wolse"><span class="num">1</span>청년월세지원</button>
+    <button type="button" role="tab" id="tab-jeonse" data-tab="jeonse" aria-selected="false" aria-controls="panel-jeonse"><span class="num">2</span>버팀목 전세대출</button>
+    <button type="button" role="tab" id="tab-table" data-tab="table" aria-selected="false" aria-controls="panel-table"><span class="num">3</span>2026 기준표</button>
+  </nav>
+
+  <!-- ═══════════ 1. 청년월세지원 ═══════════ -->
+  <section class="panel" id="panel-wolse" role="tabpanel" aria-labelledby="tab-wolse">
+    <div class="grid">
+      <form class="card" id="wolseForm" onsubmit="return false">
+        <h2>내 조건 입력<span>청년월세지원</span></h2>
+        <p class="hdesc">2026년 모집 기준입니다. 모르는 항목은 그대로 두어도 결과가 나옵니다.</p>
+
+        <div class="field">
+          <label for="wbYear">출생연도</label>
+          <select class="inp" id="wbYear"></select>
+          <p class="hint" id="wbAgeHint">2026년 신청 가능 출생연도는 1991~2007년생입니다(출생연도 기준).</p>
+        </div>
+
+        <div class="field">
+          <label for="wbLive">부모님과의 거주 형태</label>
+          <select class="inp" id="wbLive">
+            <option value="sep">부모님과 따로 살고 있다</option>
+            <option value="same">부모님과 같은 집에 산다</option>
+            <option value="split">부모님과 같은 주소지에서 세대만 분리했다</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="wbMarry">혼인 상태</label>
+          <select class="inp" id="wbMarry">
+            <option value="single">미혼</option>
+            <option value="married">기혼(사실혼 포함)</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="wbHouse">주택 소유</label>
+          <select class="inp" id="wbHouse">
+            <option value="none">본인·세대원 모두 무주택</option>
+            <option value="own">본인 또는 세대원이 주택·분양권·입주권 보유</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="wbType">지금 사는 집의 계약 형태</label>
+          <select class="inp" id="wbType">
+            <option value="monthly">보증금 있는 월세(반전세 포함)</option>
+            <option value="jeonse">전세</option>
+            <option value="public">공공임대주택(행복주택·매입임대 등)</option>
+            <option value="other">한 방을 여러 명이 나눠 쓰는 전대차 등</option>
+          </select>
+        </div>
+
+        <div class="two">
+          <div class="field">
+            <label for="wbDep">임차보증금</label>
+            <div class="inp"><input id="wbDep" type="text" inputmode="numeric" class="money" value="10,000,000" autocomplete="off" /><span class="unit">원</span></div>
+            <p class="hint" id="wbDepHint">1,000만 원</p>
+          </div>
+          <div class="field">
+            <label for="wbRent">월세</label>
+            <div class="inp"><input id="wbRent" type="text" inputmode="numeric" class="money" value="450,000" autocomplete="off" /><span class="unit">원</span></div>
+            <p class="hint" id="wbRentHint">45만 원</p>
+          </div>
+        </div>
+
+        <div class="two">
+          <div class="field">
+            <label for="wbYouthIncome">청년가구 연소득<span style="font-weight:700;color:var(--sub2)"> (세전)</span></label>
+            <div class="inp"><input id="wbYouthIncome" type="text" inputmode="numeric" class="money" value="18,000,000" autocomplete="off" /><span class="unit">원</span></div>
+          </div>
+          <div class="field">
+            <label for="wbYouthSize">청년가구원 수</label>
+            <select class="inp" id="wbYouthSize">
+              <option value="1">1인</option>
+              <option value="2">2인</option>
+              <option value="3">3인</option>
+              <option value="4">4인</option>
+            </select>
+          </div>
+        </div>
+        <p class="hint" style="margin:-6px 0 13px">소득평가액 = 연소득에서 근로·사업소득 30%를 뺀 뒤 12로 나눈 월 금액으로 봅니다.</p>
+
+        <div class="two">
+          <div class="field">
+            <label for="wbParentIncome">원가구 연소득<span style="font-weight:700;color:var(--sub2)"></span></label>
+            <div class="inp"><input id="wbParentIncome" type="text" inputmode="numeric" class="money" value="40,000,000" autocomplete="off" /><span class="unit">원</span></div>
+          </div>
+          <div class="field">
+            <label for="wbParentSize">원가구원 수</label>
+            <select class="inp" id="wbParentSize">
+              <option value="2">2인</option>
+              <option value="3" selected>3인</option>
+              <option value="4">4인</option>
+              <option value="5">5인</option>
+              <option value="6">6인</option>
+            </select>
+          </div>
+        </div>
+        <p class="hint" style="margin:-6px 0 13px">원가구 = 청년가구 + 부모(1촌 이내 직계혈족). 만 30세 이상이거나 기혼이면 원가구는 보지 않습니다.</p>
+
+        <div class="two">
+          <div class="field">
+            <label for="wbYouthAsset">청년가구 총재산</label>
+            <div class="inp"><input id="wbYouthAsset" type="text" inputmode="numeric" class="money" value="5,000,000" autocomplete="off" /><span class="unit">원</span></div>
+          </div>
+          <div class="field">
+            <label for="wbParentAsset">원가구 총재산</label>
+            <div class="inp"><input id="wbParentAsset" type="text" inputmode="numeric" class="money" value="300,000,000" autocomplete="off" /><span class="unit">원</span></div>
+          </div>
+        </div>
+        <p class="hint" style="margin:-6px 0 13px">예금·자동차·전월세보증금 등을 더하고 임차보증금 용도 부채를 뺀 값입니다.</p>
+
+        <div class="field">
+          <label for="wbWelfare">주거급여 수급</label>
+          <select class="inp" id="wbWelfare">
+            <option value="no">받지 않는다</option>
+            <option value="yes">받고 있다(월차임분 포함)</option>
+          </select>
+        </div>
+
+        <div class="chips" style="display:flex;gap:6px;flex-wrap:wrap;margin-top:4px">
+          <button type="button" data-preset="alone" style="border:1px solid var(--line);background:#fafbfc;color:var(--sub);font:inherit;font-size:11.5px;font-weight:800;padding:8px 11px;border-radius:999px;cursor:pointer">1인 자취 예시</button>
+          <button type="button" data-preset="tight" style="border:1px solid var(--line);background:#fafbfc;color:var(--sub);font:inherit;font-size:11.5px;font-weight:800;padding:8px 11px;border-radius:999px;cursor:pointer">월세 높은 예시</button>
+        </div>
+      </form>
+
+      <div>
+        <section class="card res" aria-live="polite">
+          <div class="verdict">
+            <span class="vb ok" id="wVerdict">적격</span>
+            <span class="vt" id="wVerdictDesc">조건을 모두 채웠습니다.</span>
+          </div>
+          <div class="big">
+            <span class="lb">예상 지원액 (월)</span>
+            <div class="val" id="wAmount">200,000<small>원</small></div>
+            <p class="sub" id="wAmountSub">최대 24개월 → 총 4,800,000원</p>
+          </div>
+          <div class="tiles">
+            <div class="tile"><span>지원 개월</span><b id="wMonths">24개월</b></div>
+            <div class="tile"><span>총 지원액</span><b id="wTotal">480만 원</b></div>
+            <div class="tile"><span>소득 기준</span><b id="wIncomeLimit">154만 원</b></div>
+          </div>
+          <div class="rows" id="wRows"></div>
+          <div class="warnbox info" id="wSchedule">2026년 청년월세지원 신청은 3월 30일~5월 29일로 마감되었습니다. 2027년 모집 일정은 아직 공고되지 않았습니다.</div>
+          <div class="warnbox amber" id="wNote" hidden></div>
+        </section>
+
+        <div class="alts" id="wAlts" hidden>
+          <h3>이 경우에 쓸 수 있는 다른 도구</h3>
+          <div id="wAltList"></div>
+        </div>
+
+        <div class="cmp">
+          <h3>내 소득·재산과 기준선 비교</h3>
+          <p class="desc">소득은 월 소득평가액(근로·사업소득 30% 공제 후) 기준입니다.</p>
+          <div class="scroll"><table class="tbl" id="wCompare"></table></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ 2. 버팀목 전세대출 ═══════════ -->
+  <section class="panel" id="panel-jeonse" role="tabpanel" aria-labelledby="tab-jeonse" hidden>
+    <div class="grid">
+      <form class="card" id="jeonseForm" onsubmit="return false">
+        <h2>내 조건 입력<span>버팀목 전세자금</span></h2>
+        <p class="hdesc">2026년 10월 19일 고시 기준입니다. 계약 전이어도 예상 한도를 미리 볼 수 있습니다.</p>
+
+        <div class="two">
+          <div class="field">
+            <label for="jbYear">출생연도</label>
+            <select class="inp" id="jbYear"></select>
+          </div>
+          <div class="field">
+            <label for="jbRegion">집 위치</label>
+            <select class="inp" id="jbRegion">
+              <option value="cap">수도권(서울·인천·경기)</option>
+              <option value="local" selected>그 외 지역(부산·경남 등)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="jbMarry">혼인 상태</label>
+          <select class="inp" id="jbMarry">
+            <option value="single">미혼</option>
+            <option value="new">혼인 7년 이내(또는 3개월 안에 결혼)</option>
+            <option value="old">혼인 7년 초과</option>
+          </select>
+        </div>
+
+        <div class="two">
+          <div class="field">
+            <label for="jbKids">미성년 자녀 수</label>
+            <select class="inp" id="jbKids">
+              <option value="0">없음</option>
+              <option value="1">1명</option>
+              <option value="2">2명</option>
+              <option value="3">3명 이상</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="jbHead">세대주 여부</label>
+            <select class="inp" id="jbHead">
+              <option value="yes">세대주(또는 1개월 내 세대주 예정)</option>
+              <option value="no">세대원</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="jbHouse">무주택 여부</label>
+          <select class="inp" id="jbHouse">
+            <option value="none">세대원 전원 무주택</option>
+            <option value="own">세대원 중 주택 보유자가 있다</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="jbLoan">기존 전세자금대출·주택담보대출</label>
+          <select class="inp" id="jbLoan">
+            <option value="none">없다</option>
+            <option value="yes">있다(기금·은행 전세자금 포함)</option>
+          </select>
+        </div>
+
+        <div class="two">
+          <div class="field">
+            <label for="jbIncome">부부합산 연소득</label>
+            <div class="inp"><input id="jbIncome" type="text" inputmode="numeric" class="money" value="32,000,000" autocomplete="off" /><span class="unit">원</span></div>
+          </div>
+          <div class="field">
+            <label for="jbAsset">부부합산 순자산</label>
+            <div class="inp"><input id="jbAsset" type="text" inputmode="numeric" class="money" value="60,000,000" autocomplete="off" /><span class="unit">원</span></div>
+          </div>
+        </div>
+
+        <div class="two">
+          <div class="field">
+            <label for="jbDep">임차보증금</label>
+            <div class="inp"><input id="jbDep" type="text" inputmode="numeric" class="money" value="150,000,000" autocomplete="off" /><span class="unit">원</span></div>
+            <p class="hint" id="jbDepHint">1억 5,000만 원</p>
+          </div>
+          <div class="field">
+            <label for="jbArea">전용면적</label>
+            <div class="inp"><input id="jbArea" type="text" inputmode="numeric" value="59" autocomplete="off" /><span class="unit">㎡</span></div>
+          </div>
+        </div>
+
+        <div class="chips" style="display:flex;gap:6px;flex-wrap:wrap;margin-top:4px">
+          <button type="button" data-preset="j-busan" style="border:1px solid var(--line);background:#fafbfc;color:var(--sub);font:inherit;font-size:11.5px;font-weight:800;padding:8px 11px;border-radius:999px;cursor:pointer">부산 원룸 1.5억</button>
+          <button type="button" data-preset="j-cap" style="border:1px solid var(--line);background:#fafbfc;color:var(--sub);font:inherit;font-size:11.5px;font-weight:800;padding:8px 11px;border-radius:999px;cursor:pointer">서울 오피스텔 2.5억</button>
+        </div>
+      </form>
+
+      <div>
+        <section class="card res" aria-live="polite">
+          <div class="verdict">
+            <span class="vb ok" id="jVerdict">청년전용 가능</span>
+            <span class="vt" id="jVerdictDesc">예상 한도와 금리입니다.</span>
+          </div>
+          <div class="big">
+            <span class="lb">예상 대출한도</span>
+            <div class="val" id="jLimit">120,000,000<small>원</small></div>
+            <p class="sub" id="jLimitSub">보증금의 80% · 호당 한도 1.5억 원</p>
+          </div>
+          <div class="tiles">
+            <div class="tile"><span>예상 금리(연)</span><b id="jRate">2.9%</b></div>
+            <div class="tile"><span>월 이자</span><b id="jMonth">290,000원</b></div>
+            <div class="tile"><span>내가 준비할 돈</span><b id="jSelf">3,000만 원</b></div>
+          </div>
+          <div class="rows" id="jRows"></div>
+          <div class="warnbox info" id="jNote">금리는 국토교통부 고시 변동금리(2026.10.19 기준)이고, 우대금리(최대 0.5%p)와 보증기관 심사는 반영하지 않았습니다.</div>
+        </section>
+
+        <div class="alts" id="jAlts" hidden>
+          <h3>이 경우에 쓸 수 있는 다른 도구</h3>
+          <div id="jAltList"></div>
+        </div>
+
+        <div class="cmp">
+          <h3>버팀목 3종 비교 — 내 조건으로 계산</h3>
+          <p class="desc">내 한도·금리를 같은 기준으로 나란히 놓았습니다. 조건이 맞지 않는 상품은 '대상 아님'으로 표시됩니다.</p>
+          <div class="scroll"><table class="tbl" id="jCompare"></table></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ 3. 2026 기준표 ═══════════ -->
+  <section class="panel" id="panel-table" role="tabpanel" aria-labelledby="tab-table" hidden>
+    <div class="info">
+      <h2>2026년 기준 중위소득과 청년월세 선정 기준<span>보건복지부 고시 제2025-135호</span></h2>
+      <p class="hdesc">청년월세지원은 청년가구는 기준 중위소득 60% 이하, 원가구는 100% 이하를 봅니다. 아래 표가 그 기준선입니다.</p>
+      <div class="scroll">
+        <table class="tbl">
+          <thead><tr><th>가구원 수</th><th>기준 중위소득 100%</th><th>60% (청년가구)</th><th>50% (원가구 분리 기준)</th></tr></thead>
+          <tbody>
+            <tr><td>1인</td><td>2,564,238원</td><td>1,538,543원</td><td>1,282,119원</td></tr>
+            <tr><td>2인</td><td>4,199,292원</td><td>2,519,575원</td><td>2,099,646원</td></tr>
+            <tr><td>3인</td><td>5,359,036원</td><td>3,215,422원</td><td>2,679,518원</td></tr>
+            <tr><td>4인</td><td>6,494,738원</td><td>3,896,843원</td><td>3,247,369원</td></tr>
+            <tr><td>5인</td><td>7,556,719원</td><td>4,534,031원</td><td>3,778,360원</td></tr>
+            <tr><td>6인</td><td>8,555,952원</td><td>5,133,571원</td><td>4,277,976원</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="hdesc" style="margin:10px 0 0">7인 이상은 1인 늘 때마다 959,198원씩 늘어납니다(7인 9,515,150원). 2026년 기준 중위소득은 2025년보다 6.51% 오른 금액입니다.</p>
+
+      <h3>청년월세지원 요건 한눈에</h3>
+      <div class="scroll">
+        <table class="tbl">
+          <thead><tr><th>항목</th><th>2026년 기준</th></tr></thead>
+          <tbody>
+            <tr><td>나이</td><td>만 19~34세 (2026년 신청 가능 출생연도 1991~2007년생)</td></tr>
+            <tr><td>거주</td><td>부모님과 별도 거주 · 무주택 (같은 주소 세대분리는 대상 아님)</td></tr>
+            <tr><td>보증금·월세</td><td>보증금 5,000만 원 이하 + 월세 60만 원 이하<br />월세가 60만 원을 넘어도 보증금 환산액(연 2.5%)과 합쳐 70만 원 이하면 가능</td></tr>
+            <tr><td>청년가구 소득</td><td>기준 중위소득 60% 이하</td></tr>
+            <tr><td>원가구 소득</td><td>기준 중위소득 100% 이하 (만 30세 이상·기혼 등은 미적용)</td></tr>
+            <tr><td>청년가구 재산</td><td>총재산가액 1억 2,200만 원 이하</td></tr>
+            <tr><td>원가구 재산</td><td>총재산가액 4억 7,000만 원 이하</td></tr>
+            <tr><td>지원액</td><td>실제 내는 월세 중 월 최대 20만 원 × 최대 24개월 (생애 1회, 총 480만 원)</td></tr>
+            <tr><td>청약통장</td><td>2026년 신규 모집부터 가입 요건 폐지</td></tr>
+            <tr><td>제외</td><td>주택 소유(분양권·입주권 포함), 2촌 이내 친척 집 임차, 공공임대주택, 전세, 1실 다수 전대차</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>버팀목 전세자금대출 3종 비교</h3>
+      <div class="scroll">
+        <table class="tbl">
+          <thead><tr><th>구분</th><th>청년전용</th><th>신혼부부전용</th><th>일반</th></tr></thead>
+          <tbody>
+            <tr><td>대상</td><td>만 19~34세 무주택 세대주</td><td>혼인 7년 이내·3개월 내 결혼</td><td>성년 무주택 세대주</td></tr>
+            <tr><td>부부합산 연소득</td><td>5,000만 원 이하</td><td>7,500만 원 이하</td><td>5,000만 원 이하</td></tr>
+            <tr><td>순자산</td><td>3억 4,500만 원 이하</td><td>3억 4,500만 원 이하</td><td>3억 4,500만 원 이하</td></tr>
+            <tr><td>임차보증금</td><td>3억 원 이하</td><td>수도권 4억·그 외 3억 원</td><td>수도권 3억·그 외 2억 원</td></tr>
+            <tr><td>호당 한도</td><td>1억 5,000만 원</td><td>수도권 2억 5,000만·그 외 1억 6,000만</td><td>수도권 1억 2,000만·그 외 8,000만</td></tr>
+            <tr><td>보증금 대비</td><td>80%</td><td>80%</td><td>70%</td></tr>
+            <tr><td>기본금리(연)</td><td>2.2~3.3%</td><td>1.9~3.3%</td><td>2.5~3.5%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="hdesc" style="margin:10px 0 0">공통: 임차 전용면적 85㎡ 이하, 보증금의 5% 이상 지불, 세대원 전원 무주택. 청년전용은 만 25세 미만 단독세대주이면 60㎡ 이하·한도 1억 2,000만 원입니다. 중소·중견기업 재직자는 병역기간만큼 최대 만 39세까지 인정됩니다.</p>
+
+      <h3>청년전용 버팀목 금리 (2026.10.19 고시)</h3>
+      <div class="scroll">
+        <table class="tbl">
+          <thead><tr><th>부부합산 연소득</th><th>기본금리</th></tr></thead>
+          <tbody>
+            <tr><td>2,000만 원 이하</td><td>연 2.2%</td></tr>
+            <tr><td>2,000만 원 초과 ~ 4,000만 원 이하</td><td>연 2.5%</td></tr>
+            <tr><td>4,000만 원 초과 ~ 6,000만 원 이하</td><td>연 2.9%</td></tr>
+            <tr><td>6,000만 원 초과 ~ 7,500만 원 이하(신혼가구)</td><td>연 3.3%</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>일반 버팀목 금리 — 소득 × 보증금</h3>
+      <div class="scroll">
+        <table class="tbl">
+          <thead><tr><th>부부합산 연소득</th><th>5,000만 이하</th><th>5,000만 초과~1억</th><th>1억 초과</th></tr></thead>
+          <tbody>
+            <tr><td>2,000만 원 이하</td><td>2.5%</td><td>2.6%</td><td>2.7%</td></tr>
+            <tr><td>2,000만 초과~4,000만</td><td>2.7%</td><td>2.8%</td><td>2.9%</td></tr>
+            <tr><td>4,000만 초과~6,000만</td><td>3.0%</td><td>3.1%</td><td>3.2%</td></tr>
+            <tr><td>6,000만 초과~7,500만</td><td>3.3%</td><td>3.4%</td><td>3.5%</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>신혼부부전용 금리 — 소득 × 보증금</h3>
+      <div class="scroll">
+        <table class="tbl">
+          <thead><tr><th>부부합산 연소득</th><th>5,000만 이하</th><th>~1억</th><th>~1.5억</th><th>1.5억 초과</th></tr></thead>
+          <tbody>
+            <tr><td>2,000만 원 이하</td><td>1.9%</td><td>2.0%</td><td>2.1%</td><td>2.2%</td></tr>
+            <tr><td>2,000만 초과~4,000만</td><td>2.2%</td><td>2.3%</td><td>2.4%</td><td>2.5%</td></tr>
+            <tr><td>4,000만 초과~6,000만</td><td>2.6%</td><td>2.7%</td><td>2.8%</td><td>2.9%</td></tr>
+            <tr><td>6,000만 초과~7,500만</td><td>3.0%</td><td>3.1%</td><td>3.2%</td><td>3.3%</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="hdesc" style="margin:10px 0 0">대출 대상 주택이 지방(서울·인천·경기 외)이면 위 금리에서 0.2%p 낮아집니다. 우대금리는 최대 0.5%p(기초생활수급·차상위·한부모 1.0%p, 다자녀 0.7%p)이고, 모두 적용해도 최저 연 1.0%입니다.</p>
+    </div>
+  </section>
+
+  <!-- ═══════════ 서류 체크리스트 ═══════════ -->
+  <section class="info" aria-labelledby="h-docs">
+    <h2 id="h-docs">신청 전 필수 서류 체크리스트<span>빠지면 접수 자체가 안 됩니다</span></h2>
+    <p class="hdesc">청년월세지원은 필수·추가서류가 빠지면 접수 불가이고, 15일 안에 보완하지 않으면 직권 취소됩니다. 버팀목은 계약 후 잔금일·전입일 중 빠른 날부터 3개월 안에 신청해야 합니다.</p>
+
+    <h3>① 청년월세지원 (복지로 또는 주민센터)</h3>
+    <ul class="chk">
+      <li><b>월세지원 신청서</b> · 청년월세지원 확인서 — 복지로 온라인 작성 가능</li>
+      <li><b>소득·재산 신고서</b> — 온라인은 재산(부채 포함)만 입력, 소득은 공적자료로 조회</li>
+      <li><b>임대차계약서</b> — 전대차면 등기부등본 또는 건축물대장 함께</li>
+      <li><b>최근 3개월 월세 이체 증빙</b> — 계좌입금 확인서 등 실제 납부 사실</li>
+      <li><b>청년 본인 통장 사본</b> — 월세는 본인 계좌로만 지급</li>
+      <li><b>가족관계증명서(상세)</b> · <b>주민등록등본</b> — 원가구 구성원과 본인 포함</li>
+      <li><b>전입신고</b> — 임차 주택에 전입신고가 되어 있어야 합니다</li>
+      <li><b>부채 증빙</b>(해당 시) — 주택구입·임차보증금 용도 대출만 인정</li>
+    </ul>
+
+    <h3>② 버팀목 전세자금대출 (기금 수탁은행)</h3>
+    <ul class="chk">
+      <li><b>임대차계약서</b> — 계약금 5% 이상 지급한 상태(영수증·이체내역)</li>
+      <li><b>확정일자</b> — 주민센터 또는 인터넷등기소에서 받아 두기</li>
+      <li><b>주민등록등본</b>·<b>가족관계증명서</b> — 세대원 전원 무주택 확인</li>
+      <li><b>건강보험 자격득실확인서</b> — 근로소득자 재직·소득 확인</li>
+      <li><b>소득금액증명원</b> — 사업소득자는 사업자등록증 함께</li>
+      <li><b>재직증명서</b> — 1년 미만 재직이면 한도가 줄 수 있어 확인 필요</li>
+      <li><b>신분증</b>·<b>도장</b> — 은행 창구 접수 시</li>
+      <li><b>전입신고</b> — 잔금일과 함께 3개월 신청 기한의 기준</li>
+    </ul>
+  </section>
+
+  <!-- ═══════════ FAQ ═══════════ -->
+  <section class="info" aria-labelledby="h-faq">
+    <h2 id="h-faq">자주 묻는 질문<span>2026년 기준</span></h2>
+    <p class="hdesc">판정이 애매할 때 가장 많이 나오는 질문만 모았습니다.</p>
+
+    <details class="faq">
+      <summary>부모님 집에서 세대만 분리해 살면 청년월세지원이 되나요?</summary>
+      <div class="ans">안 됩니다. 청년월세지원은 <b>주민등록상 부모와 별도 거주</b>가 요건입니다. 같은 주소지에서 세대만 분리한 경우는 대상이 아니고, 실제로 따로 살면서 전입신고를 옮겨야 합니다. 부모 중 한 명만 함께 사는 한부모 가정은 예외로 인정됩니다.</div>
+    </details>
+
+    <details class="faq">
+      <summary>월세가 60만 원을 넘으면 무조건 탈락인가요?</summary>
+      <div class="ans">아니요. <b>보증금 환산액(연 2.5%)과 월세를 합쳐 70만 원 이하</b>면 신청할 수 있습니다. 예를 들어 보증금 1,000만 원(월 환산 20,833원)에 월세 65만 원이면 합계 670,833원으로 기준을 넘지 않습니다. 다만 보증금 자체가 5,000만 원을 넘으면 어떤 경우에도 대상이 아닙니다.</div>
+    </details>
+
+    <details class="faq">
+      <summary>청약통장에 가입해야 하나요?</summary>
+      <div class="ans">2026년 신규 모집부터 <b>청약통장 가입 요건은 폐지</b>되었습니다. 2차 사업(2024~2025년) 때 신설됐던 요건이라, 이전에 탈락했더라도 이번에는 해당 사유로 떨어지지 않습니다.</div>
+    </details>
+
+    <details class="faq">
+      <summary>소득이 기준을 조금 넘으면 아예 안 되나요?</summary>
+      <div class="ans">소득은 <b>소득평가액</b>으로 봅니다. 근로·사업소득의 30%를 공제한 뒤 계산하므로, 세전 연소득이 기준보다 조금 높아도 공제 후 기준 아래로 내려오는 경우가 많습니다. 이 계산기는 연소득에서 30%를 빼고 12로 나눈 값을 기준선과 비교합니다. 실제 조사는 사회보장정보시스템 공적자료로 이뤄지므로 결과가 달라질 수 있습니다.</div>
+    </details>
+
+    <details class="faq">
+      <summary>전세로 살면 청년월세지원을 받을 수 없나요?</summary>
+      <div class="ans">맞습니다. 청년월세지원은 <b>보증부 월세(반전세 포함)</b>만 대상이고 전세는 제외됩니다. 전세로 살고 있다면 <b>버팀목 전세자금대출</b>이 맞는 제도입니다. 이 페이지 2번 탭에서 예상 한도를 바로 볼 수 있고, <a href="https://chickenmuya.github.io/jeonse-wolse-calculator/">4호 전세·월세 전환율 계산기</a>로 전세와 월세 중 어느 쪽이 유리한지 비교할 수 있습니다.</div>
+    </details>
+
+    <details class="faq">
+      <summary>공공임대(행복주택·매입임대)에 살면 어떻게 되나요?</summary>
+      <div class="ans">청년월세지원에서는 <b>제외</b>됩니다. 다만 공공임대 거주자는 임대료가 이미 낮게 책정돼 있고, 별도의 주거급여·청년 주거지원 제도를 쓸 수 있습니다. 이 계산기는 공공임대를 선택하면 부적격으로 처리합니다.</div>
+    </details>
+
+    <details class="faq">
+      <summary>버팀목 한도는 어떻게 정해지나요?</summary>
+      <div class="ans">세 가지 중 <b>가장 작은 금액</b>입니다. ① 호당 한도(청년전용 1억 5,000만 원), ② 임차보증금 × 대출비율(청년·신혼 80%, 일반 70%), ③ 보증기관(HF·HUG) 보증 한도. 여기에 재직 1년 미만이면 2,000만 원 이하로 줄 수 있습니다. 이 계산기는 ①과 ②만 반영합니다.</div>
+    </details>
+  </section>
+
+  <!-- ═══════════ CTA ═══════════ -->
+  <section class="cta" aria-labelledby="h-cta">
+    <span class="eyebrow">집 구할 때 같이 보는 계산</span>
+    <h3 id="h-cta">전세·월세 중 뭐가 유리한지, <em>이자까지 넣어</em> 비교해 보세요</h3>
+    <div class="cta-actions">
+      <a class="btn primary" href="https://chickenmuya.github.io/jeonse-wolse-calculator/" target="_blank" rel="noopener noreferrer">4호 전세·월세 전환율 계산기 열기</a>
+      <a class="btn ghost" href="https://chickenmuya.github.io/rent-tax-refund-calculator/" target="_blank" rel="noopener noreferrer">3호 월세 연말정산 환급 계산기</a>
+    </div>
+    <a class="link" href="https://ctee.kr/place/chickenmu" target="_blank" rel="noopener noreferrer">치킨무야 크티 상점 전체 보기 →</a>
+    <p class="cta-foot">이 진단기는 계속 무료입니다. 시트는 같은 계산식을 엑셀·구글시트로 옮겨 둔 유료 템플릿입니다.</p>
+  </section>
+
+  <!-- ═══════════ 기준 ═══════════ -->
+  <section class="basis" aria-labelledby="h-basis">
+    <h2 id="h-basis">진단 기준과 근거</h2>
+    <ul>
+      <li><b>청년월세지원</b> : 「청년기본법」상 청년(만 19~34세, 2026년 신청 가능 출생연도 1991~2007년생)으로 부모와 별도 거주하는 무주택자. 임차보증금 <b>5,000만 원 이하 + 월세 60만 원 이하</b>(월세가 넘으면 보증금 환산액과 합산해 70만 원 이하, 주택임대차보호법 제7조의2제2호에 따라 연 2.5% 적용). 출처: 정부24 「청년월세 지원」, 복지로 2026년 청년월세 지원 신청 안내(2026.3.20.), 국토교통부 사업 안내.</li>
+      <li><b>소득·재산 기준</b> : 청년가구 기준 중위소득 <b>60% 이하</b>·총재산가액 <b>1억 2,200만 원 이하</b>, 원가구 기준 중위소득 <b>100% 이하</b>·총재산가액 <b>4억 7,000만 원 이하</b>. 만 30세 이상·혼인·미혼부모 또는 청년가구 소득이 중위 50% 이상으로 생계를 달리한다고 인정되면 원가구는 보지 않습니다.</li>
+      <li><b>2026년 기준 중위소득</b> : 1인 2,564,238원 / 2인 4,199,292원 / 3인 5,359,036원 / 4인 6,494,738원 / 5인 7,556,719원 / 6인 8,555,952원 (보건복지부 고시 제2025-135호, 2025.8.1., 2026.1.1. 시행). 2025년 대비 6.51% 인상.</li>
+      <li><b>지원 규모</b> : 실제 내는 월세 중 <b>월 최대 20만 원 × 최대 24개월</b>(생애 1회, 총 480만 원). 2026년 신규 수혜자는 2028년 12월까지 지급. 주거급여 수급자는 월차임분을 차감.</li>
+      <li><b>청약통장</b> : 2차 사업에서 신설된 가입 요건은 <b>2026년 신규 수혜자 모집부터 삭제</b>(국토교통부, 2026.3.18.).</li>
+      <li><b>버팀목 전세자금대출</b> : 주택도시기금 상품안내(2026.10.19. 고시, 유효기간 2027.9.30.까지). 청년전용은 만 19~34세 무주택 세대주, 부부합산 연소득 5,000만 원 이하, 순자산 <b>3억 4,500만 원 이하</b>(2026년 기준), 임차보증금 3억 원 이하·전용 85㎡ 이하, 한도 <b>보증금의 80% 이내 최대 1억 5,000만 원</b>, 금리 <b>연 2.2~3.3%</b>.</li>
+      <li><b>2025.6.28. 이후 계약</b> : 청년전용 호당 한도가 2억 원에서 1억 5,000만 원으로, 신혼부부전용은 수도권 3억·그 외 2억 원에서 2억 5,000만·1억 6,000만 원으로 줄었습니다(금융위 6.27 가계부채 관리 강화 방안).</li>
+    </ul>
+    <p>진단 결과는 <b>참고용</b>입니다. 실제 선정은 사회보장정보시스템 공적자료 조사와 시·군·구 심사로 정해지고, 대출은 보증기관(HF·HUG) 심사와 자산심사 결과에 따라 한도·금리가 달라집니다. 이 계산기는 소득을 근로·사업소득만으로 단순화했고, 재산·부채는 입력값을 그대로 씁니다. <b>입력한 값은 서버로 전송되지 않고 브라우저 안에서만 계산됩니다.</b></p>
+    <div class="sign"><span>만든 사람 · 치킨무야</span><span>2026년 12월 기준</span></div>
+  </section>
+
+  <!-- 공통 · 같이 쓰면 편한 도구 -->
+  <section class="cmtools" aria-labelledby="cmtools-h">
+    <h2 id="cmtools-h">같이 쓰면 편한 도구 <span>치킨무야 무료 웹툴 7종</span></h2>
+    <p class="cmtools-desc">회원가입·설치 없이 브라우저에서 바로 쓰고, 입력한 값은 서버로 보내지 않습니다.</p>
+    <ul>
+    <li><a href="https://chickenmuya.github.io/shift-pay-calculator/"><b>1호 · 주휴·연장·야간수당 계산기</b><small>시급만 넣으면 주휴·야간수당과 세후 월급까지 10초</small></a></li>
+    <li><a href="https://chickenmuya.github.io/shift-calendar-generator/"><b>2호 · 교대근무 캘린더 생성기</b><small>주야비휴 패턴을 월별 달력·캘린더 파일(.ics)로</small></a></li>
+    <li><a href="https://chickenmuya.github.io/rent-tax-refund-calculator/"><b>3호 · 월세·연말정산 환급 계산기</b><small>월세 세액공제·중소기업 감면 반영 환급액</small></a></li>
+    <li><a href="https://chickenmuya.github.io/jeonse-wolse-calculator/"><b>4호 · 전세·월세 전환율 계산기</b><small>법정 5.25% 상한과 전세대출 이자 비교</small></a></li>
+    <li><a href="https://chickenmuya.github.io/qr-card-generator/"><b>5호 · QR·와이파이 카드 생성기</b><small>와이파이·링크·명함 QR을 카드 이미지로 저장</small></a></li>
+    <li><a href="https://chickenmuya.github.io/salary-severance-calculator/"><b>6호 · 연봉 실수령액·퇴직금·실업급여</b><small>4대보험·간이세액표로 세후 월급, 퇴직금, 구직급여까지</small></a></li>
+    <li><div class="cur" aria-current="true"><b>7호 · 청년월세지원·버팀목 자가진단</b><small>2026년 소득·재산·보증금 기준으로 적격 여부와 예상 한도</small><em>지금 보는 중</em></div></li>
+    </ul>
+  </section>
+
+</main>
+
+<footer>© 2026 치킨무야 · 이 사이트의 무료 도구 7종은 회원가입 없이 사용할 수 있습니다. · <a href="https://chickenmuya.github.io/privacy.html">개인정보처리방침</a></footer>
+
+<noscript><p style="padding:20px;text-align:center">이 진단기는 자바스크립트로 계산합니다. 브라우저에서 자바스크립트를 켜 주세요.</p></noscript>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ══════════ 기준값 (2026년) ══════════ */
+  var YEAR_NOW = 2026;
+  var MEDIAN100 = {1:2564238, 2:4199292, 3:5359036, 4:6494738, 5:7556719, 6:8555952};
+  var MEDIAN60  = {1:1538543, 2:2519575, 3:3215422, 4:3896843, 5:4534031, 6:5133571};
+  var WOLSE_MAX_RENT = 600000;        /* 월세 60만 원 */
+  var WOLSE_MAX_SUM  = 700000;        /* 환산 합산 70만 원 */
+  var WOLSE_DEP_MAX  = 50000000;      /* 보증금 5,000만 원 */
+  var WOLSE_CONV     = 0.025;         /* 보증금 월세 환산 연 2.5% */
+  var WOLSE_MONTHLY  = 200000;        /* 월 최대 20만 원 */
+  var WOLSE_MONTHS   = 24;
+  var ASSET_YOUTH    = 122000000;     /* 1억 2,200만 */
+  var ASSET_PARENT   = 470000000;     /* 4억 7,000만 */
+  var NET_ASSET_MAX  = 345000000;     /* 버팀목 순자산 3.45억 */
+  var KID_FROM_AGE   = 1991, KID_TO_AGE = 2007;
+
+  var BUG_NORMAL = { income: 50000000, dep: {cap:300000000, local:200000000}, cap: {cap:120000000, local:80000000}, ratio: 0.70, rateBase: 2.5, rateTop: 3.5 };
+  var BUG_YOUTH  = { income: 50000000, dep: 300000000, cap: 150000000, capU25: 120000000, ratio: 0.80, rateBase: 2.2, rateTop: 3.3 };
+  var BUG_NEW    = { income: 75000000, dep: {cap:400000000, local:300000000}, cap: {cap:250000000, local:160000000}, ratio: 0.80, rateBase: 1.9, rateTop: 3.3 };
+
+  /* ══════════ 도우미 ══════════ */
+  function $(id) { return document.getElementById(id); }
+  function num(v) { return parseInt(String(v == null ? '' : v).replace(/[^0-9]/g, ''), 10) || 0; }
+  function comma(n) { return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
+  function wonShort(n) {
+    n = Math.round(n);
+    if (n >= 100000000) {
+      var eok = Math.floor(n / 100000000), man = Math.round((n % 100000000) / 10000);
+      return eok + '억' + (man ? ' ' + comma(man) + '만' : '') + ' 원';
+    }
+    if (n >= 10000) return comma(Math.round(n / 10000)) + '만 원';
+    return comma(n) + '원';
+  }
+  function pct(a, b) { return b > 0 ? (a / b * 100) : 0; }
+
+  function fillYears(sel, from, to, def) {
+    var out = '';
+    for (var y = to; y >= from; y--) { out += '<option value="' + y + '"' + (y === def ? ' selected' : '') + '>' + y + '년생</option>'; }
+    sel.innerHTML = out;
+  }
+
+  /* 금액 입력 콤마 */
+  function bindMoney(el) {
+    el.addEventListener('input', function () {
+      var v = num(el.value);
+      el.value = v ? comma(v) : '';
+    });
+    el.addEventListener('blur', function () { el.value = comma(num(el.value)); });
+  }
+
+  /* ══════════ 탭 ══════════ */
+  var CURTAB = 'wolse';
+  var tabBtns = document.querySelectorAll('.tabs button[data-tab]');
+  function showTab(name) {
+    CURTAB = name;
+    for (var i = 0; i < tabBtns.length; i++) {
+      var b = tabBtns[i], on = b.getAttribute('data-tab') === name;
+      b.setAttribute('aria-selected', on ? 'true' : 'false');
+      var panel = $( 'panel-' + b.getAttribute('data-tab') );
+      if (panel) panel.hidden = !on;
+    }
+    try { window.scrollTo({top: 0, behavior: 'auto'}); } catch (e) {}
+  }
+  for (var ti = 0; ti < tabBtns.length; ti++) {
+    tabBtns[ti].addEventListener('click', function () { showTab(this.getAttribute('data-tab')); });
+  }
+
+  /* ════════════════════════════════════════════════
+     1. 청년월세지원
+     ════════════════════════════════════════════════ */
+  fillYears($('wbYear'), 1980, 2012, 1998);
+  var moneyInputs = document.querySelectorAll('#wolseForm .money, #jeonseForm .money');
+  for (var mi = 0; mi < moneyInputs.length; mi++) bindMoney(moneyInputs[mi]);
+
+  function youthMonthlyIncome(annual) { return Math.round(annual * 0.7 / 12); }
+
+  function calcWolse() {
+    var birth = parseInt($('wbYear').value, 10);
+    var age = YEAR_NOW - birth;
+    var live = $('wbLive').value;
+    var marry = $('wbMarry').value;
+    var house = $('wbHouse').value;
+    var type = $('wbType').value;
+    var dep = num($('wbDep').value);
+    var rent = num($('wbRent').value);
+    var yIncAnnual = num($('wbYouthIncome').value);
+    var ySize = parseInt($('wbYouthSize').value, 10);
+    var pIncAnnual = num($('wbParentIncome').value);
+    var pSize = parseInt($('wbParentSize').value, 10);
+    var yAsset = num($('wbYouthAsset').value);
+    var pAsset = num($('wbParentAsset').value);
+    var welfare = $('wbWelfare').value === 'yes';
+
+    var yInc = youthMonthlyIncome(yIncAnnual);
+    var pInc = youthMonthlyIncome(pIncAnnual);
+    var yLimit = MEDIAN60[ySize] || MEDIAN60[1];
+    var pLimit = MEDIAN100[pSize] || MEDIAN100[1];
+
+    /* 원가구 심사 대상 여부: 만 30세 이상 또는 기혼이면 미적용 */
+    var parentCheck = (age < 30) && (marry === 'single');
+    var escape50 = yInc >= Math.round(MEDIAN100[ySize] * 0.5);
+
+    var rows = [];
+    var hard = 0, soft = 0;
+
+    function push(label, state, value, note) {
+      rows.push({label: label, state: state, value: value, note: note});
+      if (state === 'no') hard++;
+      if (state === 'mid') soft++;
+    }
+
+    /* 나이 */
+    if (birth >= KID_FROM_AGE && birth <= KID_TO_AGE) {
+      push('나이', 'ok', '만 ' + age + '세', '2026년 신청 가능 출생연도(1991~2007년생)에 들어갑니다.');
+    } else {
+      push('나이', 'no', '만 ' + age + '세', birth < KID_FROM_AGE ? '만 34세를 넘었습니다(1990년생 이전).' : '만 19세가 되지 않았습니다(2008년생 이후).');
+    }
+
+    /* 거주 */
+    if (live === 'sep') push('부모님과 별도 거주', 'ok', '충족', '전입신고가 임차 주택에 되어 있어야 합니다.');
+    else if (live === 'same') push('부모님과 별도 거주', 'no', '미충족', '부모님과 같은 집에 살면 대상이 아닙니다.');
+    else push('부모님과 별도 거주', 'no', '미충족', '같은 주소에서 세대만 분리한 경우는 별도 거주로 보지 않습니다.');
+
+    /* 무주택 */
+    if (house === 'none') push('무주택', 'ok', '충족', '분양권·입주권도 소유로 봅니다.');
+    else push('무주택', 'no', '미충족', '주택·분양권·입주권이 있으면 대상이 아닙니다.');
+
+    /* 계약 형태 */
+    if (type === 'monthly') push('보증부 월세', 'ok', '충족', '반전세(보증금+월세)도 포함됩니다.');
+    else if (type === 'jeonse') push('보증부 월세', 'no', '전세', '청년월세지원은 전세 거주자를 지원하지 않습니다.');
+    else if (type === 'public') push('보증부 월세', 'no', '공공임대', '공공임대주택 거주자는 제외됩니다.');
+    else push('보증부 월세', 'no', '전대차', '한 실(방)을 여러 명이 나눠 쓰는 전대차는 제외됩니다.');
+
+    /* 보증금 */
+    if (dep <= WOLSE_DEP_MAX) push('임차보증금', 'ok', wonShort(dep), '기준 5,000만 원 이하');
+    else push('임차보증금', 'no', wonShort(dep), '보증금 5,000만 원을 넘으면 월세와 상관없이 대상이 아닙니다.');
+
+    /* 월세 */
+    var conv = Math.round(dep * WOLSE_CONV / 12);
+    if (rent <= WOLSE_MAX_RENT) {
+      push('월세', 'ok', wonShort(rent), '기준 60만 원 이하');
+    } else if (rent + conv <= WOLSE_MAX_SUM) {
+      push('월세', 'mid', wonShort(rent), '월세가 60만 원을 넘지만 보증금 환산액(' + comma(conv) + '원)과 합쳐 ' + comma(rent + conv) + '원으로 70만 원 이하입니다.');
+    } else {
+      push('월세', 'no', wonShort(rent), '보증금 환산액 ' + comma(conv) + '원을 더하면 ' + comma(rent + conv) + '원으로 70만 원을 넘습니다.');
+    }
+
+    /* 청년가구 소득 */
+    var yRatio = pct(yInc, yLimit);
+    if (yInc <= yLimit) push('청년가구 소득(60%)', 'ok', comma(yInc) + '원', '기준 ' + comma(yLimit) + '원 이하 · ' + yRatio.toFixed(1) + '%');
+    else if (yInc <= yLimit * 1.1) push('청년가구 소득(60%)', 'mid', comma(yInc) + '원', '기준 ' + comma(yLimit) + '원보다 ' + comma(yInc - yLimit) + '원 많습니다. 소득평가액 산정 방식에 따라 달라질 수 있습니다.');
+    else push('청년가구 소득(60%)', 'no', comma(yInc) + '원', '기준 ' + comma(yLimit) + '원의 ' + yRatio.toFixed(0) + '%입니다.');
+
+    /* 원가구 소득 */
+    if (!parentCheck) {
+      push('원가구 소득(100%)', 'skip', '미적용', age >= 30 ? '만 30세 이상이라 원가구는 보지 않습니다.' : '기혼이라 원가구는 보지 않습니다.');
+    } else if (pInc <= pLimit) {
+      push('원가구 소득(100%)', 'ok', comma(pInc) + '원', '기준 ' + comma(pLimit) + '원 이하 · ' + pct(pInc, pLimit).toFixed(1) + '%');
+    } else if (escape50) {
+      push('원가구 소득(100%)', 'mid', comma(pInc) + '원', '기준을 넘지만 청년가구 소득이 중위 50%(약 ' + comma(Math.round(MEDIAN100[ySize] * 0.5)) + '원) 이상이라 생계를 달리한다고 인정되면 원가구 심사를 받지 않습니다.');
+    } else {
+      push('원가구 소득(100%)', 'no', comma(pInc) + '원', '기준 ' + comma(pLimit) + '원을 넘고, 청년가구 소득도 중위 50% 미만이라 원가구 심사를 피하기 어렵습니다.');
+    }
+
+    /* 재산 */
+    if (yAsset <= ASSET_YOUTH) push('청년가구 재산', 'ok', wonShort(yAsset), '기준 1억 2,200만 원 이하');
+    else if (yAsset <= ASSET_YOUTH * 1.05) push('청년가구 재산', 'mid', wonShort(yAsset), '기준을 ' + wonShort(yAsset - ASSET_YOUTH) + ' 넘습니다. 부채 인정 여부에 따라 달라질 수 있습니다.');
+    else push('청년가구 재산', 'no', wonShort(yAsset), '기준 1억 2,200만 원을 넘습니다.');
+
+    if (!parentCheck) {
+      push('원가구 재산', 'skip', '미적용', '원가구 심사를 하지 않습니다.');
+    } else if (pAsset <= ASSET_PARENT) {
+      push('원가구 재산', 'ok', wonShort(pAsset), '기준 4억 7,000만 원 이하');
+    } else if (escape50) {
+      push('원가구 재산', 'mid', wonShort(pAsset), '기준을 넘지만 원가구 심사를 받지 않으면 문제되지 않습니다.');
+    } else {
+      push('원가구 재산', 'no', wonShort(pAsset), '기준 4억 7,000만 원을 넘습니다.');
+    }
+
+    /* 주거급여 */
+    if (welfare) push('주거급여 수급', 'mid', '차감 지급', '받는 주거급여 월차임분을 뺀 차액만 지원됩니다.');
+
+    /* 결과 */
+    var verdict, vdesc, amount = 0;
+    if (hard > 0) {
+      verdict = 'no'; vdesc = '기준을 벗어난 항목이 ' + hard + '개 있습니다. 아래 사유와 대안을 확인하세요.';
+      amount = 0;
+    } else {
+      amount = Math.min(rent, WOLSE_MONTHLY);
+      if (welfare) amount = Math.min(rent, WOLSE_MONTHLY);
+      if (soft > 0) { verdict = 'mid'; vdesc = '심사·서류에 따라 결과가 갈릴 수 있는 항목이 ' + soft + '개 있습니다.'; }
+      else { verdict = 'ok'; vdesc = '입력한 조건으로는 모든 요건을 채웠습니다.'; }
+    }
+
+    var vb = $('wVerdict');
+    vb.className = 'vb ' + (verdict === 'ok' ? 'ok' : verdict === 'mid' ? 'mid' : 'no');
+    vb.textContent = verdict === 'ok' ? '적격' : verdict === 'mid' ? '조건부 가능' : '부적격';
+    $('wVerdictDesc').textContent = vdesc;
+
+    $('wAmount').innerHTML = comma(amount) + '<small>원</small>';
+    if (verdict === 'no') {
+      $('wAmountSub').textContent = '지금 조건으로는 지원 대상이 아닙니다.';
+      $('wMonths').textContent = '0개월';
+      $('wTotal').textContent = '0원';
+    } else {
+      $('wAmountSub').textContent = '최대 ' + WOLSE_MONTHS + '개월 → 총 ' + comma(amount * WOLSE_MONTHS) + '원' + (welfare ? ' (주거급여 차감 전)' : '');
+      $('wMonths').textContent = WOLSE_MONTHS + '개월';
+      $('wTotal').textContent = wonShort(amount * WOLSE_MONTHS);
+    }
+    $('wIncomeLimit').textContent = wonShort(yLimit).replace(' 원', '');
+
+    /* 항목 표시 */
+    var rhtml = '';
+    for (var i = 0; i < rows.length; i++) {
+      var r = rows[i];
+      var pill = r.state === 'ok' ? '<span class="pill ok">충족</span>' : r.state === 'mid' ? '<span class="pill mid">확인 필요</span>' : r.state === 'skip' ? '<span class="pill skip">미적용</span>' : '<span class="pill no">미충족</span>';
+      rhtml += '<div class="row"><div class="rmain"><span class="nm">' + r.label + pill + '</span><span class="fx">' + r.note + '</span></div><div class="am">' + r.value + '</div></div>';
+    }
+    $('wRows').innerHTML = rhtml;
+
+    /* 안내 박스 */
+    var note = $('wNote');
+    if (welfare) {
+      note.hidden = false;
+      note.className = 'warnbox amber';
+      note.textContent = '주거급여를 받고 있으면 청년월세지원액에서 주거급여 월차임분을 뺀 차액만 지급됩니다. 주거급여 월차임분이 20만 원 이상이면 추가 지원금은 없습니다.';
+    } else if (verdict === 'mid') {
+      note.hidden = false;
+      note.className = 'warnbox amber';
+      note.textContent = '확인 필요 항목은 실제 조사에서 달라질 수 있습니다. 신청 전에 복지로 모의계산과 주민센터 상담으로 한 번 더 확인하세요.';
+    } else {
+      note.hidden = true;
+    }
+
+    /* 비교표 */
+    var cmp = '<thead><tr><th>항목</th><th>내 값</th><th>기준선</th><th>판정</th></tr></thead><tbody>';
+    function cmpRow(name, mine, limit, ok) {
+      return '<tr' + (ok === false ? '' : '') + '><td>' + name + '</td><td>' + mine + '</td><td>' + limit + '</td><td>' + (ok ? '이내' : '초과') + '</td></tr>';
+    }
+    cmp += cmpRow('청년가구 월 소득', comma(yInc) + '원', comma(yLimit) + '원 (60%)', yInc <= yLimit);
+    if (parentCheck) cmp += cmpRow('원가구 월 소득', comma(pInc) + '원', comma(pLimit) + '원 (100%)', pInc <= pLimit);
+    cmp += cmpRow('청년가구 재산', wonShort(yAsset), '1억 2,200만 원', yAsset <= ASSET_YOUTH);
+    if (parentCheck) cmp += cmpRow('원가구 재산', wonShort(pAsset), '4억 7,000만 원', pAsset <= ASSET_PARENT);
+    cmp += cmpRow('보증금 + 월세 환산', comma(dep + 0) + '원 + ' + comma(conv) + '원', '5,000만 원 + 70만 원', dep <= WOLSE_DEP_MAX && (rent + conv) <= WOLSE_MAX_SUM);
+    cmp += '</tbody>';
+    $('wCompare').innerHTML = cmp;
+
+    /* 대안 */
+    var alts = [];
+    if (hard > 0) {
+      if (type === 'jeonse') alts.push({i:'🏦', n:'2번 탭 · 버팀목 전세대출 진단', d:'전세 거주라면 청년전용 버팀목 한도·금리를 확인하세요', u:'#jeonse', tab:'jeonse'});
+      if (dep > WOLSE_DEP_MAX || (rent + conv) > WOLSE_MAX_SUM) alts.push({i:'⚖️', n:'4호 · 전세·월세 전환율 계산기', d:'보증금을 낮추거나 전세로 바꿀 때 유리한지 비교', u:'https://chickenmuya.github.io/jeonse-wolse-calculator/'});
+      if (yInc > yLimit || pInc > pLimit) alts.push({i:'🧾', n:'3호 · 월세 연말정산 환급 계산기', d:'월세지원 대상이 아니어도 월세 세액공제는 받을 수 있습니다', u:'https://chickenmuya.github.io/rent-tax-refund-calculator/'});
+      if (hard > 0 && alts.length === 0) alts.push({i:'🏠', n:'3번 탭 · 2026 기준표 보기', d:'내 조건이 어느 항목에서 걸렸는지 기준선과 비교', u:'#table', tab:'table'});
+    }
+    var altBox = $('wAlts');
+    if (alts.length) {
+      var ah = '';
+      for (var ai = 0; ai < alts.length; ai++) {
+        var a = alts[ai];
+        ah += '<a class="alt" href="' + a.u + '"' + (a.tab ? ' data-goto="' + a.tab + '"' : ' target="_blank" rel="noopener noreferrer"') + '><span class="ai">' + a.i + '</span><span><b>' + a.n + '</b><small>' + a.d + '</small></span><span class="ar">→</span></a>';
+      }
+      $('wAltList').innerHTML = ah;
+      altBox.hidden = false;
+      var gotoLinks = $('wAltList').querySelectorAll('a[data-goto]');
+      for (var gi = 0; gi < gotoLinks.length; gi++) {
+        gotoLinks[gi].addEventListener('click', function (ev) { ev.preventDefault(); showTab(this.getAttribute('data-goto')); });
+      }
+    } else {
+      altBox.hidden = true;
+    }
+
+    /* 힌트 */
+    $('wbAgeHint').textContent = '만 ' + age + '세 · 2026년 신청 가능 출생연도는 1991~2007년생입니다.';
+    $('wbDepHint').textContent = wonShort(dep);
+    $('wbRentHint').textContent = wonShort(rent);
+  }
+
+  /* 프리셋 */
+  function setIf(id, v) { var e = $(id); if (e) { e.value = v; if (e.classList.contains('money')) e.value = comma(num(v)); } }
+  document.querySelectorAll('#wolseForm [data-preset]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var p = this.getAttribute('data-preset');
+      if (p === 'alone') {
+        setIf('wbYear', 1999); setIf('wbLive', 'sep'); setIf('wbMarry', 'single'); setIf('wbHouse', 'none');
+        setIf('wbType', 'monthly'); setIf('wbDep', 10000000); setIf('wbRent', 450000);
+        setIf('wbYouthIncome', 18000000); setIf('wbYouthSize', 1);
+        setIf('wbParentIncome', 40000000); setIf('wbParentSize', 3);
+        setIf('wbYouthAsset', 5000000); setIf('wbParentAsset', 300000000); setIf('wbWelfare', 'no');
+      } else {
+        setIf('wbYear', 1996); setIf('wbLive', 'sep'); setIf('wbMarry', 'single'); setIf('wbHouse', 'none');
+        setIf('wbType', 'monthly'); setIf('wbDep', 50000000); setIf('wbRent', 720000);
+        setIf('wbYouthIncome', 26000000); setIf('wbYouthSize', 1);
+        setIf('wbParentIncome', 60000000); setIf('wbParentSize', 4);
+        setIf('wbYouthAsset', 30000000); setIf('wbParentAsset', 500000000); setIf('wbWelfare', 'no');
+      }
+      calcWolse();
+    });
+  });
+
+  ['wbYear','wbLive','wbMarry','wbHouse','wbType','wbDep','wbRent','wbYouthIncome','wbYouthSize','wbParentIncome','wbParentSize','wbYouthAsset','wbParentAsset','wbWelfare']
+    .forEach(function (id) {
+      var e = $(id);
+      if (e) { e.addEventListener('input', calcWolse); e.addEventListener('change', calcWolse); }
+    });
+
+  /* ════════════════════════════════════════════════
+     2. 버팀목 전세자금대출
+     ════════════════════════════════════════════════ */
+  fillYears($('jbYear'), 1980, 2012, 1998);
+
+  function rateYouth(income) {
+    if (income <= 20000000) return 2.2;
+    if (income <= 40000000) return 2.5;
+    if (income <= 60000000) return 2.9;
+    return 3.3;
+  }
+  function rateNormal(income, dep) {
+    var col = dep <= 50000000 ? 0 : dep <= 100000000 ? 1 : 2;
+    if (income <= 20000000) return [2.5, 2.6, 2.7][col];
+    if (income <= 40000000) return [2.7, 2.8, 2.9][col];
+    if (income <= 60000000) return [3.0, 3.1, 3.2][col];
+    return [3.3, 3.4, 3.5][col];
+  }
+  function rateNew(income, dep) {
+    var col = dep <= 50000000 ? 0 : dep <= 100000000 ? 1 : dep <= 150000000 ? 2 : 3;
+    if (income <= 20000000) return [1.9, 2.0, 2.1, 2.2][col];
+    if (income <= 40000000) return [2.2, 2.3, 2.4, 2.5][col];
+    if (income <= 60000000) return [2.6, 2.7, 2.8, 2.9][col];
+    return [3.0, 3.1, 3.2, 3.3][col];
+  }
+
+  function calcJeonse() {
+    var birth = parseInt($('jbYear').value, 10);
+    var age = YEAR_NOW - birth;
+    var region = $('jbRegion').value;
+    var marry = $('jbMarry').value;
+    var kids = parseInt($('jbKids').value, 10);
+    var head = $('jbHead').value === 'yes';
+    var house = $('jbHouse').value === 'none';
+    var noLoan = $('jbLoan').value === 'none';
+    var income = num($('jbIncome').value);
+    var asset = num($('jbAsset').value);
+    var dep = num($('jbDep').value);
+    var areaRaw = $('jbArea').value;
+    var area = parseFloat(String(areaRaw).replace(/[^0-9.]/g, '')) || 0;
+
+    var isYouthAge = age >= 19 && age <= 34;
+    var isNewMarry = (marry === 'new');
+    var rateAdj = (region === 'local') ? -0.2 : 0;
+
+    var rows = [], hard = 0, soft = 0;
+    function push(label, state, value, note) {
+      rows.push({label: label, state: state, value: value, note: note});
+      if (state === 'no') hard++;
+      if (state === 'mid') soft++;
+    }
+
+    /* 공통 */
+    if (head) push('세대주', 'ok', '충족', '1개월 내 세대분가·합가 예정자도 인정됩니다.');
+    else push('세대주', 'no', '미충족', '세대원은 신청할 수 없습니다. 세대주이거나 3개월 내 결혼으로 세대주가 될 예정이어야 합니다.');
+
+    if (house) push('무주택(세대원 전원)', 'ok', '충족', '형제·자매는 세대원에 포함하지 않습니다.');
+    else push('무주택(세대원 전원)', 'no', '미충족', '세대원 중 한 명이라도 주택이 있으면 대상이 아닙니다.');
+
+    if (noLoan) push('기존 대출', 'ok', '없음', '기금·은행 전세자금대출과 주택담보대출이 있으면 중복 대출이 안 됩니다.');
+    else push('기존 대출', 'no', '있음', '기존 전세자금대출·주택담보대출이 있으면 신규 대출이 어렵습니다.');
+
+    if (age >= 19) push('나이', age <= 34 ? 'ok' : 'skip', '만 ' + age + '세', age <= 34 ? '청년전용(만 19~34세) 대상입니다.' : '청년전용은 만 34세까지입니다. 일반·신혼부부전용은 나이 제한이 없습니다.');
+    else push('나이', 'no', '만 ' + age + '세', '민법상 성년(만 19세)이어야 합니다.');
+
+    /* 순자산 */
+    if (asset <= NET_ASSET_MAX) push('순자산', 'ok', wonShort(asset), '기준 3억 4,500만 원 이하');
+    else if (asset <= NET_ASSET_MAX * 1.03) push('순자산', 'mid', wonShort(asset), '기준을 ' + wonShort(asset - NET_ASSET_MAX) + ' 넘습니다. 자산심사에서 부채 반영에 따라 달라질 수 있습니다.');
+    else push('순자산', 'no', wonShort(asset), '기준 3억 4,500만 원을 넘으면 대출이 되지 않습니다.');
+
+    /* 상품별 판정 */
+    var prods = [];
+
+    /* 청년전용 */
+    var y = {name:'청년전용', ok: true, reasons: [], cap: BUG_YOUTH.cap, ratio: BUG_YOUTH.ratio, rate: 0, limit: 0};
+    if (!isYouthAge) { y.ok = false; y.reasons.push('만 ' + age + '세(만 19~34세 아님)'); }
+    if (!head) y.ok = false;
+    if (!house) y.ok = false;
+    if (!noLoan) y.ok = false;
+    if (income > BUG_YOUTH.income) { y.ok = false; y.reasons.push('연소득 5,000만 원 초과'); }
+    if (asset > NET_ASSET_MAX) { y.ok = false; y.reasons.push('순자산 3.45억 초과'); }
+    if (dep > BUG_YOUTH.dep) { y.ok = false; y.reasons.push('보증금 3억 원 초과'); }
+    if (area > 85) { y.ok = false; y.reasons.push('전용 85㎡ 초과'); }
+    if (age > 0 && age < 25 && area > 60) { y.ok = false; y.reasons.push('만 25세 미만 단독세대주는 60㎡ 이하'); }
+    var yCap = (age > 0 && age < 25) ? BUG_YOUTH.capU25 : BUG_YOUTH.cap;
+    y.capUsed = yCap;
+    y.rate = rateYouth(income) + rateAdj;
+    if (y.rate < 1.0) y.rate = 1.0;
+    y.limit = y.ok ? Math.min(Math.floor(dep * y.ratio), yCap) : 0;
+    prods.push(y);
+
+    /* 신혼부부전용 */
+    var n = {name:'신혼부부전용', ok: true, reasons: [], cap: BUG_NEW.cap[region], ratio: BUG_NEW.ratio, rate: 0, limit: 0};
+    if (!isNewMarry) { n.ok = false; n.reasons.push('혼인 7년 이내 아님'); }
+    if (!head) n.ok = false;
+    if (!house) n.ok = false;
+    if (!noLoan) n.ok = false;
+    if (income > BUG_NEW.income) { n.ok = false; n.reasons.push('연소득 7,500만 원 초과'); }
+    if (asset > NET_ASSET_MAX) { n.ok = false; n.reasons.push('순자산 3.45억 초과'); }
+    if (dep > BUG_NEW.dep[region]) { n.ok = false; n.reasons.push('보증금 ' + wonShort(BUG_NEW.dep[region]) + ' 초과'); }
+    if (area > 85) { n.ok = false; n.reasons.push('전용 85㎡ 초과'); }
+    n.rate = rateNew(income, dep) + rateAdj;
+    if (n.rate < 1.0) n.rate = 1.0;
+    n.limit = n.ok ? Math.min(Math.floor(dep * n.ratio), n.cap) : 0;
+    prods.push(n);
+
+    /* 일반 */
+    var g = {name:'일반', ok: true, reasons: [], cap: BUG_NORMAL.cap[region], ratio: BUG_NORMAL.ratio, rate: 0, limit: 0};
+    if (!head) g.ok = false;
+    if (!house) g.ok = false;
+    if (!noLoan) g.ok = false;
+    var incMax = (kids >= 2) ? 60000000 : 50000000;
+    if (income > incMax) { g.ok = false; g.reasons.push('연소득 ' + wonShort(incMax) + ' 초과'); }
+    if (asset > NET_ASSET_MAX) { g.ok = false; g.reasons.push('순자산 3.45억 초과'); }
+    if (dep > BUG_NORMAL.dep[region]) { g.ok = false; g.reasons.push('보증금 ' + wonShort(BUG_NORMAL.dep[region]) + ' 초과'); }
+    if (area > 85) { g.ok = false; g.reasons.push('전용 85㎡ 초과'); }
+    g.rate = rateNormal(income, dep) + rateAdj;
+    if (g.rate < 1.0) g.rate = 1.0;
+    g.limit = g.ok ? Math.min(Math.floor(dep * g.ratio), g.cap) : 0;
+    prods.push(g);
+
+    /* 최적 상품: 한도 큰 것 → 금리 낮은 것 */
+    var usable = prods.filter(function (p) { return p.ok && p.limit > 0; });
+    usable.sort(function (a, b) { return b.limit - a.limit || a.rate - b.rate; });
+    var best = usable.length ? usable[0] : null;
+
+    /* 표 */
+    var v = $('jVerdict'), vd = $('jVerdictDesc');
+    if (best) {
+      v.className = 'vb ' + (soft > 0 ? 'mid' : 'ok');
+      v.textContent = best.name + ' 가능';
+      vd.textContent = '예상 한도 ' + wonShort(best.limit) + ' · 연 ' + best.rate.toFixed(1) + '%';
+      $('jLimit').innerHTML = comma(best.limit) + '<small>원</small>';
+      var capped = best.limit >= best.capUsed || best.limit >= best.cap;
+      $('jLimitSub').textContent = '보증금의 ' + Math.round(best.ratio * 100) + '%' + (Math.floor(dep * best.ratio) > (best.capUsed || best.cap) ? ' · 호당 한도 ' + wonShort(best.capUsed || best.cap) + ' 적용' : '');
+      $('jRate').textContent = best.rate.toFixed(1) + '%';
+      var mi2 = Math.round(best.limit * best.rate / 100 / 12);
+      $('jMonth').textContent = comma(mi2) + '원';
+      var selfAmt = dep - best.limit;
+      $('jSelf').textContent = selfAmt > 0 ? wonShort(selfAmt).replace(' 원', '') : '0원';
+    } else {
+      v.className = 'vb no';
+      v.textContent = '대상 아님';
+      vd.textContent = '지금 조건으로는 세 상품 모두 요건을 채우지 못했습니다.';
+      $('jLimit').innerHTML = '0<small>원</small>';
+      $('jLimitSub').textContent = '아래 사유를 확인하세요.';
+      $('jRate').textContent = '—';
+      $('jMonth').textContent = '—';
+      $('jSelf').textContent = dep > 0 ? wonShort(dep).replace(' 원', '') : '—';
+    }
+
+    /* 항목 */
+    var rhtml = '';
+    for (var i = 0; i < rows.length; i++) {
+      var r = rows[i];
+      var pill = r.state === 'ok' ? '<span class="pill ok">충족</span>' : r.state === 'mid' ? '<span class="pill mid">확인 필요</span>' : r.state === 'no' ? '<span class="pill no">미충족</span>' : '<span class="pill skip">해당 없음</span>';
+      rhtml += '<div class="row"><div class="rmain"><span class="nm">' + r.label + pill + '</span><span class="fx">' + r.note + '</span></div><div class="am">' + r.value + '</div></div>';
+    }
+    /* 상품별 사유 */
+    var failList = [];
+    if (!best) {
+      for (var pi = 0; pi < prods.length; pi++) {
+        if (prods[pi].reasons.length) failList.push(prods[pi].name + ': ' + prods[pi].reasons.join(', '));
+      }
+      if (failList.length) rhtml += '<div class="row"><div class="rmain"><span class="nm">막힌 요건</span><span class="fx">' + failList.join('<br />') + '</span></div></div>';
+    }
+    $('jRows').innerHTML = rhtml;
+
+    /* 비교표 */
+    var ch = '<thead><tr><th>상품</th><th>한도</th><th>금리(연)</th><th>월 이자</th><th>판정</th></tr></thead><tbody>';
+    for (var qi = 0; qi < prods.length; qi++) {
+      var p = prods[qi];
+      var hl = (best && p.name === best.name);
+      var lim = p.ok ? comma(p.limit) + '원' : '—';
+      var rt = p.ok ? p.rate.toFixed(1) + '%' : '—';
+      var mo = p.ok ? comma(Math.round(p.limit * p.rate / 100 / 12)) + '원' : '—';
+      var st = p.ok ? (hl ? '추천' : '가능') : '대상 아님';
+      ch += '<tr' + (hl ? ' class="hl"' : '') + '><td>' + p.name + '</td><td>' + lim + '</td><td>' + rt + '</td><td>' + mo + '</td><td>' + st + '</td></tr>';
+    }
+    ch += '</tbody>';
+    $('jCompare').innerHTML = ch;
+
+    /* 안내 */
+    var note2 = $('jNote');
+    if (best) {
+      note2.className = 'warnbox info';
+      note2.innerHTML = '월 이자는 만기일시상환(이자만 납부) 기준입니다. <b>금리 ' + best.rate.toFixed(1) + '%</b>는 기본금리에 ' + (region === 'local' ? '지방 주택 0.2%p 인하를 ' : '') + '반영한 값이고, 중소기업 취업청년 0.3%p·부동산 전자계약 0.1%p 같은 우대금리는 넣지 않았습니다. 실제 금리·한도는 보증기관(HF·HUG) 심사와 자산심사로 정해집니다.';
+    } else {
+      note2.className = 'warnbox amber';
+      note2.textContent = '보증금 상한을 넘으면 한도가 줄어드는 것이 아니라 아예 대상에서 제외됩니다. 집을 구하기 전에 상품 요건부터 확인하세요.';
+    }
+
+    /* 대안 */
+    var alts2 = [];
+    if (!best || (best && best.limit < dep * 0.5)) {
+      alts2.push({i:'⚖️', n:'4호 · 전세·월세 전환율 계산기', d:'대출이 부족하면 월세로 돌리는 쪽이 나은지 비교', u:'https://chickenmuya.github.io/jeonse-wolse-calculator/'});
+    }
+    if (best) alts2.push({i:'🏠', n:'1번 탭 · 청년월세지원 진단', d:'보증금이 5,000만 원 이하면 매달 월세 지원도 받을 수 있습니다', u:'#wolse', tab:'wolse'});
+    alts2.push({i:'📊', n:'6호 · 연봉 실수령액 계산기', d:'소득 기준선을 맞추려면 세후 실수령액부터 확인', u:'https://chickenmuya.github.io/salary-severance-calculator/'});
+    var ah2 = '';
+    for (var a2 = 0; a2 < alts2.length; a2++) {
+      var q = alts2[a2];
+      ah2 += '<a class="alt" href="' + q.u + '"' + (q.tab ? ' data-goto="' + q.tab + '"' : ' target="_blank" rel="noopener noreferrer"') + '><span class="ai">' + q.i + '</span><span><b>' + q.n + '</b><small>' + q.d + '</small></span><span class="ar">→</span></a>';
+    }
+    $('jAltList').innerHTML = ah2;
+    $('jAlts').hidden = false;
+    var goto2 = $('jAltList').querySelectorAll('a[data-goto]');
+    for (var g2 = 0; g2 < goto2.length; g2++) {
+      goto2[g2].addEventListener('click', function (ev) { ev.preventDefault(); showTab(this.getAttribute('data-goto')); });
+    }
+
+    $('jbDepHint').textContent = wonShort(dep);
+  }
+
+  document.querySelectorAll('#jeonseForm [data-preset]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var p = this.getAttribute('data-preset');
+      if (p === 'j-busan') {
+        setIf('jbYear', 1998); setIf('jbRegion', 'local'); setIf('jbMarry', 'single'); setIf('jbKids', 0);
+        setIf('jbHead', 'yes'); setIf('jbHouse', 'none'); setIf('jbLoan', 'none');
+        setIf('jbIncome', 32000000); setIf('jbAsset', 60000000); setIf('jbDep', 150000000); setIf('jbArea', 59);
+      } else {
+        setIf('jbYear', 1994); setIf('jbRegion', 'cap'); setIf('jbMarry', 'single'); setIf('jbKids', 0);
+        setIf('jbHead', 'yes'); setIf('jbHouse', 'none'); setIf('jbLoan', 'none');
+        setIf('jbIncome', 45000000); setIf('jbAsset', 90000000); setIf('jbDep', 250000000); setIf('jbArea', 44);
+      }
+      calcJeonse();
+    });
+  });
+
+  ['jbYear','jbRegion','jbMarry','jbKids','jbHead','jbHouse','jbLoan','jbIncome','jbAsset','jbDep','jbArea']
+    .forEach(function (id) {
+      var e = $(id);
+      if (e) { e.addEventListener('input', calcJeonse); e.addEventListener('change', calcJeonse); }
+    });
+
+  /* 초기 계산 */
+  calcWolse();
+  calcJeonse();
+
+  window.cmCalc = {wolse: calcWolse, jeonse: calcJeonse};
+})();
+</script>
+
+</body>
+</html>
