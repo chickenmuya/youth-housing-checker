@@ -26,7 +26,7 @@
       var label = (a.textContent || '').replace(/\s+/g, ' ').trim().slice(0, 60);
       if (href.indexOf('ctee.kr') !== -1) { track('store_click', {store: 'ctee', link_url: href, link_text: label}); return; }
       if (href.indexOf('kmong.com') !== -1) { track('store_click', {store: 'kmong', link_url: href, link_text: label}); return; }
-      var cmTools = ['shift-pay-calculator','shift-calendar-generator','rent-tax-refund-calculator','jeonse-wolse-calculator','qr-card-generator','salary-severance-calculator','youth-housing-checker','freelancer-tax-refund-calculator','health-insurance-checker','card-tax-deduction-calculator','car-tax-cost-calculator'];
+      var cmTools = ['shift-pay-calculator','shift-calendar-generator','rent-tax-refund-calculator','jeonse-wolse-calculator','qr-card-generator','salary-severance-calculator','youth-housing-checker','freelancer-tax-refund-calculator','health-insurance-checker','card-tax-deduction-calculator','car-tax-cost-calculator','mid-year-tax-refund-calculator'];
       for (var ti = 0; ti < cmTools.length; ti++) { if (href.indexOf(cmTools[ti]) !== -1) { track('tool_switch', {to_tool: cmTools[ti]}); return; } }
     }
     var b = t && t.closest ? t.closest('button') : null;
@@ -259,7 +259,7 @@
 
 <header class="cmtop">
   <div class="cmtop-in">
-    <a class="cmtop-brand" href="https://chickenmuya.github.io/"><i></i>무료 계산기 <span>직장·생활 11종</span></a>
+    <a class="cmtop-brand" href="https://chickenmuya.github.io/"><i></i>무료 계산기 <span>직장·생활 12종</span></a>
     <nav class="cmtop-nav" aria-label="다른 무료 도구">
       <a href="https://chickenmuya.github.io/shift-pay-calculator/" title="교대·알바 주휴·연장·야간수당 계산기">1호 수당 계산</a>
       <a href="https://chickenmuya.github.io/shift-calendar-generator/" title="교대근무 패턴 캘린더 생성기">2호 교대근무표</a>
@@ -271,6 +271,7 @@
       <a href="https://chickenmuya.github.io/health-insurance-checker/" title="건강보험 피부양자·퇴사 후 임의계속가입 계산기">9호 건강보험</a>
       <a href="https://chickenmuya.github.io/card-tax-deduction-calculator/" title="신용·체크카드 연말정산 소득공제 계산기">10호 카드 소득공제</a>
       <a href="https://chickenmuya.github.io/car-tax-cost-calculator/" title="자동차 취득세·등록비·할부 이자·유류비 계산기">11호 자동차세</a>
+      <a href="https://chickenmuya.github.io/mid-year-tax-refund-calculator/" title="중도퇴사자 연말정산 환급·이직자 합산 정산 계산기">12호 중도퇴사 환급</a>
     </nav>
   </div>
 </header>
@@ -764,12 +765,12 @@
       <li><b>2025.6.28. 이후 계약</b> : 청년전용 호당 한도가 2억 원에서 1억 5,000만 원으로, 신혼부부전용은 수도권 3억·그 외 2억 원에서 2억 5,000만·1억 6,000만 원으로 줄었습니다(금융위 6.27 가계부채 관리 강화 방안).</li>
     </ul>
     <p>진단 결과는 <b>참고용</b>입니다. 실제 선정은 사회보장정보시스템 공적자료 조사와 시·군·구 심사로 정해지고, 대출은 보증기관(HF·HUG) 심사와 자산심사 결과에 따라 한도·금리가 달라집니다. 이 계산기는 소득을 근로·사업소득만으로 단순화했고, 재산·부채는 입력값을 그대로 씁니다. <b>입력한 값은 서버로 전송되지 않고 브라우저 안에서만 계산됩니다.</b></p>
-    <div class="sign"><span>생활 계산기 11종</span><span>2026년 12월 기준</span></div>
+    <div class="sign"><span>생활 계산기 12종</span><span>2026년 12월 기준</span></div>
   </section>
 
   <!-- 공통 · 같이 쓰면 편한 도구 -->
   <section class="cmtools" aria-labelledby="cmtools-h">
-    <h2 id="cmtools-h">같이 쓰면 편한 도구 <span>무료 계산기 11종</span></h2>
+    <h2 id="cmtools-h">같이 쓰면 편한 도구 <span>무료 계산기 12종</span></h2>
     <p class="cmtools-desc">회원가입·설치 없이 브라우저에서 바로 쓰고, 입력한 값은 서버로 보내지 않습니다.</p>
     <ul>
     <li><a href="https://chickenmuya.github.io/shift-pay-calculator/"><b>1호 · 주휴·연장·야간수당 계산기</b><small>시급만 넣으면 주휴·야간수당과 세후 월급까지 10초</small></a></li>
@@ -783,6 +784,8 @@
     <li><a href="https://chickenmuya.github.io/health-insurance-checker/"><b>9호 · 건강보험 피부양자·임의계속가입</b><small>2026·2027년 기준으로 피부양자 진단·퇴사 후 보험료 비교</small></a></li>
     <li><a href="https://chickenmuya.github.io/card-tax-deduction-calculator/"><b>10호 · 신용·체크카드 소득공제·절세액</b><small>총급여 25% 문턱과 공제율별 소득공제·예상 환급액, 12월 황금비율</small></a></li>
     <li><a href="https://chickenmuya.github.io/car-tax-cost-calculator/"><b>11호 · 자동차 취득세·할부·유류비</b><small>취득세 7%·경차 4%·전기차 감면, 공채, 할부 이자, 월 유류비</small></a></li>
+    <li><a href="https://chickenmuya.github.io/mid-year-tax-refund-calculator/"><b>12호 · 중도퇴사자 연말정산 환급</b><small>퇴사·이직자의 5월 환급액과 두 직장 합산 추가납부액</small></a></li>
+
 
 
 
@@ -792,7 +795,7 @@
 
 </main>
 
-<footer>© 2026 무료 계산기 모음 · 이 사이트의 무료 도구 11종은 회원가입 없이 사용할 수 있습니다. · <a href="https://chickenmuya.github.io/about.html">사이트 소개</a> · <a href="https://chickenmuya.github.io/privacy.html">개인정보처리방침</a></footer>
+<footer>© 2026 무료 계산기 모음 · 이 사이트의 무료 도구 12종은 회원가입 없이 사용할 수 있습니다. · <a href="https://chickenmuya.github.io/about.html">사이트 소개</a> · <a href="https://chickenmuya.github.io/privacy.html">개인정보처리방침</a></footer>
 
 <noscript><p style="padding:20px;text-align:center">이 진단기는 자바스크립트로 계산합니다. 브라우저에서 자바스크립트를 켜 주세요.</p></noscript>
 
